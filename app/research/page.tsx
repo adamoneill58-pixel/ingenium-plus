@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { getRuntimeDataset } from "@/lib/v151/runtime-data";
 
-const LATEST_REVIEW_DATE = "2026-11-16";
+const LATEST_REVIEW_DATE = "2026-12-24";
 
 export const metadata: Metadata = {
   title: "Research & sources | INGENIUM+",

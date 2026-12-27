@@ -15,13 +15,13 @@ test("Vercel serves the reviewed public release without Cloudflare bindings", as
   assert.equal(response.status, 200);
   const data = await response.json();
   assert.equal(data.storage, "release-snapshot");
-  assert.equal(data.records.length, 251);
+  assert.equal(data.records.length, 258);
   assert.ok(data.records.every((record) => record.type !== "student" && record.dataClassification !== "sample"));
   const html = await (await request("/")).text();
   assert.match(html, /Source-backed release snapshot/);
-  assert.match(html, /Basics of Media Education — January 2027/);
+  assert.ok(data.records.some((record) => record.id === "bip-rouen-eu-theory-2027"));
   const reviewHtml = await (await request("/research")).text();
-  assert.match(reviewHtml, /on <!-- -->2026-11-16|on 2026-11-16/);
+  assert.match(reviewHtml, /on <!-- -->2026-12-24|on 2026-12-24/);
   assert.doesNotMatch(html, /Database setup required/);
 });
 

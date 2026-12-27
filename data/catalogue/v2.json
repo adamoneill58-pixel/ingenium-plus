@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "researchDate": "2026-11-06",
+  "researchDate": "2026-12-24",
   "records": [
     {
       "id": "university-uniovi",
@@ -348,7 +348,7 @@
       "title": "Engage & Enjoy: an Inclusive and Multicultural INGENIUM Experience",
       "type": "bip",
       "subtype": "Blended Intensive Programme",
-      "studentSummary": "A verified INGENIUM programme combining virtual collaboration with a short period of physical mobility.",
+      "studentSummary": "Oviedo physical week: 26–30 April 2027. Four virtual sessions are scheduled across April and May.",
       "fullDescription": "A verified INGENIUM programme combining virtual collaboration with a short period of physical mobility. Virtual component: four Tuesdays, 6 April–4 May 2027. Hosted by Oviedo. Future delivery dates do not establish that applications are open.",
       "status": "Upcoming",
       "availability": "Ask your home university about eligibility, nomination, deadlines and mobility support.",
@@ -370,16 +370,17 @@
       "capacity": "1–5 participants per partner",
       "actionLabel": "Check programme and local nomination route",
       "officialUrl": "https://ingenium-university.eu/event/ingenium-inclusion-bip/",
-      "sourceId": "review-20261106-ab4157b56e98",
-      "lastVerified": "2026-11-06",
+      "sourceId": "review-20261224-bip-engage-enjoy",
+      "lastVerified": "2026-12-24",
       "confidence": "High",
       "dataClassification": "verified",
       "startDate": "2027-04-26",
       "endDate": "2027-04-30",
       "availabilityStatus": "unknown",
       "activityDatePrecision": "day",
-      "lastChecked": "2026-11-06",
+      "lastChecked": "2026-12-24",
       "sourceIds": [
+        "review-20261224-bip-engage-enjoy",
         "review-20261106-ab4157b56e98",
         "bips-2627"
       ]
@@ -478,7 +479,7 @@
       "type": "bip",
       "subtype": "Blended Intensive Programme",
       "studentSummary": "A verified INGENIUM programme combining virtual collaboration with a short period of physical mobility.",
-      "fullDescription": "A verified INGENIUM programme combining virtual collaboration with a short period of physical mobility. Virtual component runs between February and May 2027. Future delivery dates do not establish that applications are open.",
+      "fullDescription": "Physical week: 12–16 April 2027 at Xamk. Online collaboration runs from February to May. The Alliance index lists 5 ECTS and the detailed programme page lists 4. Confirm credits with the programme coordinator.",
       "status": "Upcoming",
       "availability": "Ask your home university about eligibility, nomination, deadlines and mobility support.",
       "universityIds": [
@@ -494,24 +495,25 @@
       "deliveryMode": "Blended",
       "mobilityType": "Short-term physical mobility plus virtual learning",
       "dateLabel": "Physical programme: 2027-04-12 to 2027-04-16",
-      "ects": 5,
       "eligibility": "Students at INGENIUM partner universities; programme-specific conditions may apply",
       "language": "English",
       "capacity": "15–25 students",
       "actionLabel": "Check programme and local nomination route",
       "officialUrl": "https://ingenium-university.eu/event/bip-international-project-challenge-ipc-an-integrated-cross-sector-and-international-collaborative-initiative/",
-      "sourceId": "review-20261106-cf09e3992236",
-      "lastVerified": "2026-11-06",
+      "sourceId": "review-20261224-bip-international-project-challenge",
+      "lastVerified": "2026-12-24",
       "confidence": "High",
       "dataClassification": "verified",
       "startDate": "2027-04-12",
       "endDate": "2027-04-16",
       "availabilityStatus": "unknown",
       "activityDatePrecision": "day",
-      "lastChecked": "2026-11-06",
+      "lastChecked": "2026-12-24",
       "sourceIds": [
+        "review-20261224-bip-international-project-challenge",
         "review-20261106-cf09e3992236",
-        "bips-2627"
+        "bips-2627",
+        "review-20261224-bip-index"
       ]
     },
     {
@@ -520,8 +522,8 @@
       "title": "MedChem BIP: Exploring Medicinal Chemistry",
       "type": "bip",
       "subtype": "Blended Intensive Programme",
-      "studentSummary": "A verified INGENIUM programme combining virtual collaboration with a short period of physical mobility.",
-      "fullDescription": "A verified INGENIUM programme combining virtual collaboration with a short period of physical mobility. Virtual component: 14–18 June 2027. Future delivery dates do not establish that applications are open.",
+      "studentSummary": "Physical component in Pescara: 7–11 June 2027. The programme lists a separate virtual component for 14–18 June.",
+      "fullDescription": "The programme describes 7–11 June as the physical component in Pescara and 14–18 June as the virtual component. Check the programme schedule and nomination route with your home university.",
       "status": "Upcoming",
       "availability": "Ask your home university about eligibility, nomination, deadlines and mobility support.",
       "universityIds": [
@@ -536,22 +538,23 @@
       "academicLevel": "Higher education students",
       "deliveryMode": "Blended",
       "mobilityType": "Short-term physical mobility plus virtual learning",
-      "dateLabel": "Physical programme: 2027-06-07 to 2027-06-11",
+      "dateLabel": "Physical: 7–11 June 2027 · virtual: 14–18 June 2027",
       "ects": 3,
       "eligibility": "Students at INGENIUM partner universities; programme-specific conditions may apply",
       "language": "English",
       "actionLabel": "Check programme and local nomination route",
       "officialUrl": "https://ingenium-university.eu/event/medchem-bip-exploring-medicinal-chemistry-a-hands-on-journey-for-future-scientists/",
-      "sourceId": "review-20261106-669471b449f1",
-      "lastVerified": "2026-11-06",
+      "sourceId": "review-20261224-bip-medchem",
+      "lastVerified": "2026-12-24",
       "confidence": "High",
       "dataClassification": "verified",
       "startDate": "2027-06-07",
       "endDate": "2027-06-11",
       "availabilityStatus": "unknown",
       "activityDatePrecision": "day",
-      "lastChecked": "2026-11-06",
+      "lastChecked": "2026-12-24",
       "sourceIds": [
+        "review-20261224-bip-medchem",
         "review-20261106-669471b449f1",
         "bips-2627"
       ]
@@ -608,7 +611,7 @@
       "title": "Nature-Based Wellbeing Experience",
       "type": "bip",
       "subtype": "Blended Intensive Programme",
-      "studentSummary": "A verified INGENIUM programme combining virtual collaboration with a short period of physical mobility.",
+      "studentSummary": "Physical programme at Xamk: 24–28 May 2027. Check published prerequisites and virtual preparation before applying.",
       "fullDescription": "A verified INGENIUM programme combining virtual collaboration with a short period of physical mobility. Virtual component: 21 April 2027. Future delivery dates do not establish that applications are open.",
       "status": "Upcoming",
       "availability": "Ask your home university about eligibility, nomination, deadlines and mobility support.",
@@ -631,16 +634,17 @@
       "capacity": "15–30 students",
       "actionLabel": "Check programme and local nomination route",
       "officialUrl": "https://ingenium-university.eu/event/bip-nature-based-wellbeing-experience/",
-      "sourceId": "review-20261106-9162bdc8e2b0",
-      "lastVerified": "2026-11-06",
+      "sourceId": "review-20261224-bip-nature-wellbeing",
+      "lastVerified": "2026-12-24",
       "confidence": "High",
       "dataClassification": "verified",
       "startDate": "2027-05-24",
       "endDate": "2027-05-28",
       "availabilityStatus": "unknown",
       "activityDatePrecision": "day",
-      "lastChecked": "2026-11-06",
+      "lastChecked": "2026-12-24",
       "sourceIds": [
+        "review-20261224-bip-nature-wellbeing",
         "review-20261106-9162bdc8e2b0",
         "bips-2627"
       ]
@@ -694,8 +698,8 @@
       "title": "School Community Development and Youth Work Approaches",
       "type": "bip",
       "subtype": "BIP — conditions apply",
-      "studentSummary": "A verified INGENIUM programme combining virtual collaboration with a short period of physical mobility.",
-      "fullDescription": "A verified INGENIUM programme combining virtual collaboration with a short period of physical mobility. Online component during academic year 2026/2027; exact sessions are not published. Future delivery dates do not establish that applications are open.",
+      "studentSummary": "The programme page lists 24–28 May 2027 for the physical week at Xamk.",
+      "fullDescription": "The Xamk programme lists 24–28 May for the physical week. Ask your home university about the nomination route and the organiser about virtual activities.",
       "status": "Upcoming",
       "availability": "Ask your home university about eligibility, nomination, deadlines and mobility support.",
       "universityIds": [
@@ -710,23 +714,24 @@
       "academicLevel": "Higher education students",
       "deliveryMode": "Blended",
       "mobilityType": "Short-term physical mobility plus virtual learning",
-      "dateLabel": "Physical programme: 2027-05-10 to 2027-05-14",
+      "dateLabel": "Physical programme: 24–28 May 2027",
       "ects": 3,
       "eligibility": "Students at INGENIUM partner universities; programme-specific conditions may apply",
       "language": "English",
       "capacity": "15–25 students",
       "actionLabel": "Check programme and local nomination route",
       "officialUrl": "https://ingenium-university.eu/event/school-community-development-and-youth-work-approaches/",
-      "sourceId": "review-20261106-07959449238a",
-      "lastVerified": "2026-11-06",
+      "sourceId": "review-20261224-bip-community-youth",
+      "lastVerified": "2026-12-24",
       "confidence": "High",
       "dataClassification": "verified",
-      "startDate": "2027-05-10",
-      "endDate": "2027-05-14",
+      "startDate": "2027-05-24",
+      "endDate": "2027-05-28",
       "availabilityStatus": "unknown",
       "activityDatePrecision": "day",
-      "lastChecked": "2026-11-06",
+      "lastChecked": "2026-12-24",
       "sourceIds": [
+        "review-20261224-bip-community-youth",
         "review-20261106-07959449238a",
         "bips-2627"
       ]
@@ -2493,23 +2498,24 @@
       "deliveryMode": "Virtual",
       "workload": "Approximately one hour",
       "eligibility": "INGENIUM students and staff",
-      "actionLabel": "View the course and sign-up route",
+      "actionLabel": "Find your university’s registration route",
       "officialUrl": "https://ingenium-university.eu/courses/business-model-canvas/",
-      "sourceId": "review-20261106-ea84022d44ac",
-      "lastVerified": "2026-11-06",
+      "sourceId": "review-20261224-business-model-canvas",
+      "lastVerified": "2026-12-24",
       "confidence": "High",
       "featured": true,
       "dataClassification": "verified",
       "ects": 0,
-      "lastChecked": "2026-11-06",
+      "lastChecked": "2026-12-24",
       "sourceIds": [
+        "review-20261224-business-model-canvas",
         "review-20261106-ea84022d44ac",
         "review-20261106-2c4a9a2f3f07",
         "bmc-live",
         "review-20261106-120a71c0394c"
       ],
       "availabilityStatus": "open",
-      "fullDescription": "Work through the Business Model Canvas in around one hour and earn a digital badge. Students and staff at HKA and MTU use the institution-specific registration forms on the official page; other alliance users follow the platform route. No business idea is required."
+      "fullDescription": "MTU students and staff request access using the form on the official page. Other partner university students and staff use the linked course page and sign in with their institution. This resource awards a digital badge on completion."
     },
     {
       "id": "initiative-innovation-challenge",
@@ -3499,18 +3505,19 @@
       "dateLabel": "Evergreen catalogue resource",
       "actionLabel": "View course and access details",
       "officialUrl": "https://ingenium-university.eu/courses/a-taste-of-swedish-culture-and-language/",
-      "sourceId": "review-20261106-5e92535e0dc9",
+      "sourceId": "review-20261224-learning-swedish-culture-language",
       "sourceIds": [
+        "review-20261224-learning-swedish-culture-language",
         "review-20261106-5e92535e0dc9",
         "course-catalogue-2026",
         "review-20261106-120a71c0394c"
       ],
-      "lastVerified": "2026-11-06",
+      "lastVerified": "2026-12-24",
       "confidence": "High",
       "dataClassification": "verified",
       "availabilityStatus": "open",
       "availability": "Registration shown as open in the official catalogue; platform access conditions apply.",
-      "lastChecked": "2026-11-06"
+      "lastChecked": "2026-12-24"
     },
     {
       "id": "opportunity-annual-education-call-2026",
@@ -7465,7 +7472,7 @@
       "title": "GendEr SCAPE – A Serious Game about Gender Equality",
       "type": "course",
       "subtype": "INGENIUM catalogue course",
-      "studentSummary": "Students",
+      "studentSummary": "A virtual, uncredited activity about gender equality. The course page links to enrolment.",
       "fullDescription": "See the official course page for the course content, eligibility and platform access requirements. Registration shown as open in the official catalogue; platform access conditions apply.",
       "status": "Open",
       "availability": "Registration shown as open in the official catalogue; platform access conditions apply.",
@@ -7474,21 +7481,22 @@
         "Inclusion",
         "Accessibility"
       ],
-      "actionLabel": "View course and access details",
+      "actionLabel": "View official enrolment link",
       "officialUrl": "https://ingenium-university.eu/courses/gender-scape-a-serious-game-about-gender-equality/",
-      "sourceId": "review-20261106-5a76a1a5c31a",
+      "sourceId": "review-20261224-gender-scape-a-serious-game-about-gender-equality",
       "sourceIds": [
+        "review-20261224-gender-scape-a-serious-game-about-gender-equality",
         "review-20261106-5a76a1a5c31a",
         "fc-cat-gender-scape-a-serious-game-about-gender-equality",
         "course-catalogue-2026",
         "review-20261106-120a71c0394c"
       ],
-      "lastVerified": "2026-11-06",
+      "lastVerified": "2026-12-24",
       "confidence": "Medium",
       "dataClassification": "verified",
       "deliveryMode": "Virtual",
       "availabilityStatus": "open",
-      "lastChecked": "2026-11-06"
+      "lastChecked": "2026-12-24"
     },
     {
       "id": "course-science-meets-industry-driving-innovation-through-industry-challenges",
@@ -7847,19 +7855,20 @@
       "eligibility": "INGENIUM students and staff; check the detail page for any prerequisites",
       "actionLabel": "View course and access details",
       "officialUrl": "https://ingenium-university.eu/courses/a-taste-of-german-culture-and-language/",
-      "sourceId": "review-20261106-f48a14a015a1",
+      "sourceId": "review-20261224-course-taste-german-culture-and-language",
       "sourceIds": [
+        "review-20261224-course-taste-german-culture-and-language",
         "review-20261106-f48a14a015a1",
         "fc-cat-a-taste-of-german-culture-and-language",
         "course-catalogue-2026",
         "fc-full-taste-courses",
         "review-20261106-120a71c0394c"
       ],
-      "lastVerified": "2026-11-06",
+      "lastVerified": "2026-12-24",
       "confidence": "High",
       "dataClassification": "verified",
       "availabilityStatus": "open",
-      "lastChecked": "2026-11-06"
+      "lastChecked": "2026-12-24"
     },
     {
       "id": "course-taste-romanian-language-and-culture",
@@ -7885,19 +7894,20 @@
       "eligibility": "INGENIUM students and staff; check the detail page for any prerequisites",
       "actionLabel": "View course and access details",
       "officialUrl": "https://ingenium-university.eu/courses/a-taste-of-romanian-language-and-culture/",
-      "sourceId": "review-20261106-7b292941dde2",
+      "sourceId": "review-20261224-course-taste-romanian-language-and-culture",
       "sourceIds": [
+        "review-20261224-course-taste-romanian-language-and-culture",
         "review-20261106-7b292941dde2",
         "fc-cat-a-taste-of-romanian-language-and-culture",
         "course-catalogue-2026",
         "fc-full-taste-courses",
         "review-20261106-120a71c0394c"
       ],
-      "lastVerified": "2026-11-06",
+      "lastVerified": "2026-12-24",
       "confidence": "High",
       "dataClassification": "verified",
       "availabilityStatus": "open",
-      "lastChecked": "2026-11-06"
+      "lastChecked": "2026-12-24"
     },
     {
       "id": "course-taste-italian-culture-and-language",
@@ -7961,20 +7971,21 @@
       "eligibility": "Open for all (Bachelor, Master, Postgraduate, PhD students and staff members)",
       "actionLabel": "View course and access details",
       "officialUrl": "https://ingenium-university.eu/courses/a-taste-of-finnish-culture-and-language/",
-      "sourceId": "review-20261106-d445d99c8b67",
+      "sourceId": "review-20261224-course-taste-finnish-culture-and-language",
       "sourceIds": [
+        "review-20261224-course-taste-finnish-culture-and-language",
         "review-20261106-d445d99c8b67",
         "fc-cat-a-taste-of-finnish-culture-and-language",
         "course-catalogue-2026",
         "fc-full-taste-courses",
         "review-20261106-120a71c0394c"
       ],
-      "lastVerified": "2026-11-06",
+      "lastVerified": "2026-12-24",
       "confidence": "High",
       "dataClassification": "verified",
       "availabilityStatus": "open",
       "capacity": "10000",
-      "lastChecked": "2026-11-06"
+      "lastChecked": "2026-12-24"
     },
     {
       "id": "course-taste-spanish-culture-language",
@@ -8038,19 +8049,20 @@
       "eligibility": "INGENIUM students and staff; check the detail page for any prerequisites",
       "actionLabel": "View course and access details",
       "officialUrl": "https://ingenium-university.eu/courses/a-taste-of-french-culture-and-language/",
-      "sourceId": "review-20261106-3d6c61ba9870",
+      "sourceId": "review-20261224-course-taste-french-culture-and-language",
       "sourceIds": [
+        "review-20261224-course-taste-french-culture-and-language",
         "review-20261106-3d6c61ba9870",
         "fc-cat-a-taste-of-french-culture-and-language",
         "course-catalogue-2026",
         "fc-full-taste-courses",
         "review-20261106-120a71c0394c"
       ],
-      "lastVerified": "2026-11-06",
+      "lastVerified": "2026-12-24",
       "confidence": "High",
       "dataClassification": "verified",
       "availabilityStatus": "open",
-      "lastChecked": "2026-11-06"
+      "lastChecked": "2026-12-24"
     },
     {
       "id": "course-taste-greek-language-and-culture",
@@ -8076,19 +8088,20 @@
       "eligibility": "None",
       "actionLabel": "View course and access details",
       "officialUrl": "https://ingenium-university.eu/courses/%ce%b1-taste-of-greek-culture-and-language/",
-      "sourceId": "review-20261106-2930c4244ac4",
+      "sourceId": "review-20261224-course-taste-greek-language-and-culture",
       "sourceIds": [
+        "review-20261224-course-taste-greek-language-and-culture",
         "review-20261106-2930c4244ac4",
         "fc-cat-taste-of-greek-language-and-culture",
         "course-catalogue-2026",
         "fc-full-taste-courses",
         "review-20261106-120a71c0394c"
       ],
-      "lastVerified": "2026-11-06",
+      "lastVerified": "2026-12-24",
       "confidence": "High",
       "dataClassification": "verified",
       "availabilityStatus": "open",
-      "lastChecked": "2026-11-06"
+      "lastChecked": "2026-12-24"
     },
     {
       "id": "opportunity-course-catalogue-contributions-2026",
@@ -8297,45 +8310,42 @@
       "id": "opportunity-student-partnerships-2627-round1",
       "slug": "student-partnerships-2026-2027-round1",
       "title": "Student Partnerships 2026/2027 — Round 1",
-      "studentSummary": "Build a project with students from at least three INGENIUM universities and apply for up to €10,000. Final applications close on 1 December.",
+      "studentSummary": "Round 1 is closed. Official sources give different historical application deadlines.",
       "type": "opportunity",
       "themes": [
         "Student projects",
         "Entrepreneurship",
         "Seed funding"
       ],
-      "applicationDeadline": "2026-12-01",
-      "sourceConflict": false,
+      "sourceConflict": true,
       "funding": "The initiative advertises up to €10,000 per project, subject to the call conditions.",
       "eligibility": "Teams from at least three INGENIUM universities; check the full call.",
       "officialUrl": "https://ingenium-university.eu/ingenium-student-partnerships2/2026-2027-call/",
-      "fullDescription": "Round 1 final applications run from 4 November to 1 December 2026, 23:59 CET. The optional expression-of-interest stage ended on 3 November. Teams need at least three INGENIUM universities; no university may receive more than half the project budget. Projects run from 1 January to 15 July 2027. The detailed 2026/2027 call resolves the older overview deadline conflict.",
+      "fullDescription": "The Alliance’s application instructions list 8 December 2026 at 23:59 CET. A timeline on the same page lists 1 December 2026 at 23:59 CET. The overview lists 8 December. Both dates have passed. Check the official call for details.",
       "universityIds": [],
-      "status": "Open",
-      "availabilityStatus": "open",
-      "sourceId": "review-20261106-62533ae3bbf1",
-      "lastVerified": "2026-11-06",
-      "lastChecked": "2026-11-06",
+      "status": "Closed",
+      "availabilityStatus": "closed",
+      "sourceId": "review-20261224-partnerships-call",
+      "lastVerified": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "confidence": "High",
       "dataClassification": "verified",
-      "applicationOpenDate": "2026-11-04",
-      "deadlineTimezone": "Europe/Paris",
-      "startDate": "2027-01-01",
-      "endDate": "2027-07-15",
-      "activityDatePrecision": "day",
-      "availability": "Final applications open until 1 December 2026, 23:59 CET.",
-      "actionLabel": "View the final application requirements",
+      "availability": "Applications are closed. The detailed call lists both 1 and 8 December 2026.",
+      "actionLabel": "View closed call",
       "sourceIds": [
+        "review-20261224-partnerships-call",
+        "review-20261224-partnerships",
         "review-20261106-62533ae3bbf1",
         "v2-official-3"
       ],
       "history": [
         {
-          "label": "Round 1 final applications open",
-          "date": "2026-11-06",
-          "note": "The detailed current call confirms 1 December; the optional EOI stage has closed."
+          "label": "Closure confirmed and historical deadline disputed",
+          "date": "2026-12-24",
+          "note": "The Alliance closes the round. The detailed call still publishes two dates for the final application."
         }
-      ]
+      ],
+      "dateLabel": "Implementation window: 1 January–15 July 2027"
     },
     {
       "id": "course-irish-culture-language",
@@ -8685,8 +8695,8 @@
       "slug": "local-student-events-2026",
       "title": "Local Student Events — Rolling Funding Call",
       "type": "opportunity",
-      "studentSummary": "Apply through your university for up to €3,000 to run a local student-led INGENIUM event from January 2027.",
-      "fullDescription": "Round 1 accepts rolling proposals for events from January 2027 onwards. Apply through your local INGENIUM office at least four weeks before the event. Your university makes the funding decision. The page header and timeline give 5 October as the opening date, while a summary table says 1 October; both establish that the round is now open. Round 2 is planned for January 2027.",
+      "studentSummary": "Apply through your university for up to €3,000 to run a local student-led INGENIUM event.",
+      "fullDescription": "The Alliance lists rolling submissions and a second round from January 2027. Submit the proposal using your local university’s route, with the Alliance address copied as described in the call. Your home office confirms which round is accepting submissions.",
       "universityIds": [
         "university-uniovi",
         "university-mus",
@@ -8707,15 +8717,16 @@
       "status": "Open",
       "availabilityStatus": "open",
       "officialUrl": "https://ingenium-university.eu/students/ingenium-european-campus/ingenium-local-student-events/",
-      "sourceId": "review-20261106-f429cba323f3",
+      "sourceId": "review-20261224-local-events",
       "sourceIds": [
+        "review-20261224-local-events",
         "review-20261106-f429cba323f3"
       ],
-      "lastChecked": "2026-11-06",
-      "lastVerified": "2026-11-06",
+      "lastChecked": "2026-12-24",
+      "lastVerified": "2026-12-24",
       "confidence": "High",
       "dataClassification": "verified",
-      "actionLabel": "View the local event funding call",
+      "actionLabel": "Check your home office’s submission route",
       "eligibility": "Students and student organisations at the ten INGENIUM universities; proposals are reviewed locally.",
       "funding": "Up to €3,000 per approved event.",
       "applicationOpenDate": "2026-10-05",
@@ -9169,13 +9180,14 @@
         "university-xamk"
       ],
       "officialUrl": "https://ingenium-university.eu/courses/early-childhood-education-and-care-ecec-in-finland-2/",
-      "sourceId": "review-20261116-course-ecec-finland-jan-2027",
+      "sourceId": "review-20261224-course-ecec-finland-jan-2027",
       "sourceIds": [
+        "review-20261224-course-ecec-finland-jan-2027",
         "review-20261116-course-ecec-finland-jan-2027",
         "review-20261116-course-index"
       ],
-      "lastChecked": "2026-11-16",
-      "lastVerified": "2026-11-16",
+      "lastChecked": "2026-12-24",
+      "lastVerified": "2026-12-24",
       "confidence": "High",
       "dataClassification": "verified",
       "hostUniversityId": "university-xamk",
@@ -9193,15 +9205,15 @@
       ],
       "eligibility": "Students in social, psychological and educational fields.",
       "ects": 3,
-      "status": "Open",
-      "availabilityStatus": "open",
+      "status": "Closed",
+      "availabilityStatus": "closed",
       "applicationDeadline": "2026-12-16",
-      "availability": "Apply by 16 December 2026 through the official course page.",
+      "availability": "The published application window ended on 16 December 2026.",
       "startDate": "2027-01-12",
       "endDate": "2027-05-30",
       "dateLabel": "12 January–30 May 2027",
       "activityDatePrecision": "day",
-      "actionLabel": "View course and registration details"
+      "actionLabel": "View course information"
     },
     {
       "id": "course-basics-media-education-jan-2027",
@@ -9213,13 +9225,14 @@
         "university-xamk"
       ],
       "officialUrl": "https://ingenium-university.eu/courses/basics-of-media-education-2/",
-      "sourceId": "review-20261116-course-basics-media-education-jan-2027",
+      "sourceId": "review-20261224-course-basics-media-education-jan-2027",
       "sourceIds": [
+        "review-20261224-course-basics-media-education-jan-2027",
         "review-20261116-course-basics-media-education-jan-2027",
         "review-20261116-course-index"
       ],
-      "lastChecked": "2026-11-16",
-      "lastVerified": "2026-11-16",
+      "lastChecked": "2026-12-24",
+      "lastVerified": "2026-12-24",
       "confidence": "High",
       "dataClassification": "verified",
       "hostUniversityId": "university-xamk",
@@ -9237,15 +9250,15 @@
       ],
       "eligibility": "Students in social, psychological and educational fields.",
       "ects": 5,
-      "status": "Open",
-      "availabilityStatus": "open",
+      "status": "Closed",
+      "availabilityStatus": "closed",
       "applicationDeadline": "2026-12-16",
-      "availability": "Apply by 16 December 2026 through the official course page.",
+      "availability": "The published application window ended on 16 December 2026.",
       "startDate": "2027-01-14",
       "endDate": "2027-07-25",
       "dateLabel": "14 January–25 July 2027",
       "activityDatePrecision": "day",
-      "actionLabel": "View course and registration details"
+      "actionLabel": "View course information"
     },
     {
       "id": "course-using-wellbeing-skills-to-promote-studying-ability-jan-2027",
@@ -9257,13 +9270,14 @@
         "university-xamk"
       ],
       "officialUrl": "https://ingenium-university.eu/courses/using-wellbeing-skills-to-promote-studying-ability-2/",
-      "sourceId": "review-20261116-course-using-wellbeing-skills-to-promote-studying-ability-jan-2027",
+      "sourceId": "review-20261224-course-using-wellbeing-skills-to-promote-studying-ability-jan-2027",
       "sourceIds": [
+        "review-20261224-course-using-wellbeing-skills-to-promote-studying-ability-jan-2027",
         "review-20261116-course-using-wellbeing-skills-to-promote-studying-ability-jan-2027",
         "review-20261116-course-index"
       ],
-      "lastChecked": "2026-11-16",
-      "lastVerified": "2026-11-16",
+      "lastChecked": "2026-12-24",
+      "lastVerified": "2026-12-24",
       "confidence": "High",
       "dataClassification": "verified",
       "hostUniversityId": "university-xamk",
@@ -9281,15 +9295,15 @@
       ],
       "eligibility": "Anyone interested in the topic. The official course page lists no prerequisites.",
       "ects": 2,
-      "status": "Open",
-      "availabilityStatus": "open",
+      "status": "Closed",
+      "availabilityStatus": "closed",
       "applicationDeadline": "2026-12-16",
-      "availability": "Apply by 16 December 2026 through the official course page.",
+      "availability": "The published application window ended on 16 December 2026.",
       "startDate": "2027-01-01",
       "endDate": "2027-05-30",
       "dateLabel": "1 January–30 May 2027",
       "activityDatePrecision": "day",
-      "actionLabel": "View course and registration details",
+      "actionLabel": "View course information",
       "capacity": "20"
     },
     {
@@ -9300,13 +9314,14 @@
       "studentSummary": "Learn to design inclusive, sustainable nature-based activities for social care and community settings.",
       "universityIds": [],
       "officialUrl": "https://ingenium-university.eu/courses/nature-based-social-care/",
-      "sourceId": "review-20261116-nature-social-care",
+      "sourceId": "review-20261224-nature-based-social-care",
       "sourceIds": [
+        "review-20261224-nature-based-social-care",
         "review-20261116-nature-social-care",
         "review-20261116-course-index"
       ],
-      "lastChecked": "2026-11-16",
-      "lastVerified": "2026-11-16",
+      "lastChecked": "2026-12-24",
+      "lastVerified": "2026-12-24",
       "confidence": "High",
       "dataClassification": "verified",
       "fullDescription": "This 2 ECTS online microcredential covers nature- and arts-based methods, blue spaces and related approaches to wellbeing. The course page gives a pre-registration window from 14 December 2026 to 18 January 2027.",
@@ -9315,7 +9330,7 @@
       "applicationOpenDate": "2026-12-14",
       "applicationDeadline": "2027-01-18",
       "availability": "Pre-registration is scheduled for 14 December 2026 to 18 January 2027.",
-      "funding": "Registration fee waived for students at INGENIUM universities. Other participants pay €35 after their place is confirmed.",
+      "funding": "The €35 fee is waived for students from INGENIUM universities.",
       "deliveryMode": "Virtual",
       "themes": [
         "Wellbeing",
@@ -9330,7 +9345,7 @@
       "endDate": "2027-03-12",
       "dateLabel": "31 January–12 March 2027 (official course index)",
       "activityDatePrecision": "day",
-      "actionLabel": "Check pre-registration dates and conditions"
+      "actionLabel": "View pre-registration and course details"
     },
     {
       "id": "bip-cbpt-iasi-2027",
@@ -9494,6 +9509,251 @@
       "availabilityStatus": "closed",
       "eligibility": "The opening round was for the INGENIUM community. The top eight qualified for the final rounds.",
       "actionLabel": "Read the official tournament notice"
+    },
+    {
+      "id": "opportunity-student-partnerships-2627-round2",
+      "slug": "student-partnerships-2026-2027-round2",
+      "title": "Student Partnerships 2026/2027 — Round 2",
+      "type": "opportunity",
+      "sourceId": "review-20261224-partnerships-call",
+      "sourceIds": [
+        "review-20261224-partnerships-call"
+      ],
+      "officialUrl": "https://ingenium-university.eu/ingenium-student-partnerships2/2026-2027-call/",
+      "universityIds": [],
+      "lastChecked": "2026-12-24",
+      "lastVerified": "2026-12-24",
+      "dataClassification": "verified",
+      "confidence": "High",
+      "studentSummary": "The Alliance schedules the second call for April 2027. Check the official call for the opening date and submission route.",
+      "status": "Upcoming",
+      "availabilityStatus": "unknown",
+      "dateLabel": "Expected to open in April 2027",
+      "themes": [
+        "Student projects",
+        "Seed funding"
+      ],
+      "actionLabel": "Check official call updates"
+    },
+    {
+      "id": "course-taste-bulgarian-culture-and-language",
+      "slug": "a-taste-of-bulgarian-culture-and-language",
+      "title": "A Taste of Bulgarian Culture and Language",
+      "type": "course",
+      "sourceId": "review-20261224-bulgarian-culture",
+      "sourceIds": [
+        "review-20261224-bulgarian-culture"
+      ],
+      "officialUrl": "https://ingenium-university.eu/courses/a-taste-of-bulgarian-culture-and-language/",
+      "universityIds": [
+        "university-mus"
+      ],
+      "lastChecked": "2026-12-24",
+      "lastVerified": "2026-12-24",
+      "dataClassification": "verified",
+      "confidence": "High",
+      "studentSummary": "A beginner-level virtual learning resource in Bulgarian language and culture for Alliance students and staff.",
+      "themes": [
+        "Languages",
+        "Intercultural learning"
+      ],
+      "status": "Open",
+      "availabilityStatus": "open",
+      "deliveryMode": "Virtual",
+      "ects": 0,
+      "eligibility": "INGENIUM students and staff",
+      "actionLabel": "View official enrolment link",
+      "hostUniversityId": "university-mus"
+    },
+    {
+      "id": "opportunity-community-questionnaire-2027",
+      "slug": "community-questionnaire-2027",
+      "title": "INGENIUM Community Questionnaire — Round 2",
+      "type": "opportunity",
+      "sourceId": "review-20261224-community-questionnaire",
+      "sourceIds": [
+        "review-20261224-community-questionnaire"
+      ],
+      "officialUrl": "https://ingenium-university.eu/ingeniums-first-academic-assembly-the-community-takes-a-seat-at-the-table/",
+      "universityIds": [],
+      "lastChecked": "2026-12-24",
+      "lastVerified": "2026-12-24",
+      "dataClassification": "verified",
+      "confidence": "High",
+      "studentSummary": "Share feedback on the Alliance ahead of the next Academic Assembly.",
+      "themes": [
+        "Student voice",
+        "Community"
+      ],
+      "status": "Open",
+      "availabilityStatus": "open",
+      "deliveryMode": "Online",
+      "eligibility": "Students, staff and external partners of the ten INGENIUM universities.",
+      "applicationOpenDate": "2026-12-02",
+      "applicationDeadline": "2027-02-01",
+      "actionLabel": "Find the official questionnaire"
+    },
+    {
+      "id": "bip-rouen-eu-theory-2027",
+      "slug": "theory-and-practice-of-the-european-union",
+      "title": "Theory and Practice of the European Union",
+      "type": "bip",
+      "sourceId": "review-20261224-theory-and-practice-of-the-european-union",
+      "sourceIds": [
+        "review-20261224-theory-and-practice-of-the-european-union",
+        "review-20261224-bip-index"
+      ],
+      "officialUrl": "https://ingenium-university.eu/event/theory-and-practice-of-the-european-union/",
+      "universityIds": [
+        "university-urn"
+      ],
+      "lastChecked": "2026-12-24",
+      "lastVerified": "2026-12-24",
+      "dataClassification": "verified",
+      "confidence": "High",
+      "studentSummary": "Rouen physical week: 19–23 April 2027. Online work is planned for March; exact dates are pending.",
+      "status": "Upcoming",
+      "availabilityStatus": "unknown",
+      "themes": [
+        "European Union",
+        "Policy",
+        "Law"
+      ],
+      "academicLevel": "Bachelor / Master",
+      "eligibility": "Check programme prerequisites and the nomination route with your home university.",
+      "deliveryMode": "Blended",
+      "mobilityType": "Short-term physical mobility plus virtual learning",
+      "language": "English",
+      "ects": 3,
+      "actionLabel": "Check programme and home university route",
+      "availability": "The home university handles applications and local deadlines.",
+      "funding": "Ask your home mobility office about Erasmus+ eligibility and when travel support is paid.",
+      "hostUniversityId": "university-urn",
+      "startDate": "2027-04-19",
+      "endDate": "2027-04-23",
+      "activityDatePrecision": "day",
+      "dateLabel": "Physical programme: 19–23 April 2027"
+    },
+    {
+      "id": "bip-focus-2027",
+      "slug": "bip-focus-fostering-optimal-competencies-for-university-study",
+      "title": "FOCUS — Fostering Optimal Competencies for University Study",
+      "type": "bip",
+      "sourceId": "review-20261224-bip-focus-fostering-optimal-competencies-for-university-study",
+      "sourceIds": [
+        "review-20261224-bip-focus-fostering-optimal-competencies-for-university-study",
+        "review-20261224-bip-index"
+      ],
+      "officialUrl": "https://ingenium-university.eu/event/bip-focus-fostering-optimal-competencies-for-university-study/",
+      "universityIds": [
+        "university-xamk"
+      ],
+      "lastChecked": "2026-12-24",
+      "lastVerified": "2026-12-24",
+      "dataClassification": "verified",
+      "confidence": "High",
+      "studentSummary": "Physical week at Xamk: 5–9 April 2027. Online component: February–March.",
+      "status": "Upcoming",
+      "availabilityStatus": "unknown",
+      "themes": [
+        "Study skills",
+        "Academic development"
+      ],
+      "academicLevel": "Bachelor / Master",
+      "eligibility": "Check programme prerequisites and the nomination route with your home university.",
+      "deliveryMode": "Blended",
+      "mobilityType": "Short-term physical mobility plus virtual learning",
+      "language": "English",
+      "ects": 3,
+      "actionLabel": "Check programme and home university route",
+      "availability": "The home university handles applications and local deadlines.",
+      "funding": "Ask your home mobility office about Erasmus+ eligibility and when travel support is paid.",
+      "hostUniversityId": "university-xamk",
+      "startDate": "2027-04-05",
+      "endDate": "2027-04-09",
+      "activityDatePrecision": "day",
+      "dateLabel": "Physical programme: 5–9 April 2027"
+    },
+    {
+      "id": "bip-back-to-futures-2027",
+      "slug": "bip-back-to-the-futures-young-perspectives-on-society-media-and-change-in-europe",
+      "title": "Back to the Future(s) — Young Perspectives on Society, Media and Change in Europe",
+      "type": "bip",
+      "sourceId": "review-20261224-bip-back-to-the-futures-young-perspectives-on-society-media-and-change-in-europe",
+      "sourceIds": [
+        "review-20261224-bip-back-to-the-futures-young-perspectives-on-society-media-and-change-in-europe",
+        "review-20261224-bip-index"
+      ],
+      "officialUrl": "https://ingenium-university.eu/event/bip-back-to-the-futures-young-perspectives-on-society-media-and-change-in-europe/",
+      "universityIds": [
+        "university-hka"
+      ],
+      "lastChecked": "2026-12-24",
+      "lastVerified": "2026-12-24",
+      "dataClassification": "verified",
+      "confidence": "High",
+      "studentSummary": "Physical week in Karlsruhe: 12–16 April 2027. Online collaboration runs from January to May.",
+      "status": "Upcoming",
+      "availabilityStatus": "unknown",
+      "themes": [
+        "Media",
+        "European society",
+        "Design"
+      ],
+      "academicLevel": "Bachelor / Master",
+      "eligibility": "Check programme prerequisites and the nomination route with your home university.",
+      "deliveryMode": "Blended",
+      "mobilityType": "Short-term physical mobility plus virtual learning",
+      "language": "English",
+      "ects": 5,
+      "actionLabel": "Check programme and home university route",
+      "availability": "The home university handles applications and local deadlines.",
+      "funding": "Ask your home mobility office about Erasmus+ eligibility and when travel support is paid.",
+      "hostUniversityId": "university-hka",
+      "startDate": "2027-04-12",
+      "endDate": "2027-04-16",
+      "activityDatePrecision": "day",
+      "dateLabel": "Physical programme: 12–16 April 2027"
+    },
+    {
+      "id": "bip-marine-electrical-2027",
+      "slug": "bip-marine-electrical-systems-through-engine-room-simulation",
+      "title": "Marine Electrical Systems through Engine Room Simulation",
+      "type": "bip",
+      "sourceId": "review-20261224-bip-marine-electrical-systems-through-engine-room-simulation",
+      "sourceIds": [
+        "review-20261224-bip-marine-electrical-systems-through-engine-room-simulation",
+        "review-20261224-bip-index"
+      ],
+      "officialUrl": "https://ingenium-university.eu/event/bip-marine-electrical-systems-through-engine-room-simulation/",
+      "universityIds": [
+        "university-xamk"
+      ],
+      "lastChecked": "2026-12-24",
+      "lastVerified": "2026-12-24",
+      "dataClassification": "verified",
+      "confidence": "High",
+      "studentSummary": "Xamk lists a physical week within 10–21 May 2027. Confirm the exact week and virtual schedule with the organiser.",
+      "status": "Upcoming",
+      "availabilityStatus": "unknown",
+      "themes": [
+        "Maritime engineering",
+        "Electrical systems"
+      ],
+      "academicLevel": "Bachelor",
+      "eligibility": "Check programme prerequisites and the nomination route with your home university.",
+      "deliveryMode": "Blended",
+      "mobilityType": "Short-term physical mobility plus virtual learning",
+      "language": "English",
+      "ects": 3,
+      "actionLabel": "Check programme and home university route",
+      "availability": "The home university handles applications and local deadlines.",
+      "funding": "Ask your home mobility office about Erasmus+ eligibility and when travel support is paid.",
+      "hostUniversityId": "university-xamk",
+      "startDate": "2027-05-10",
+      "endDate": "2027-05-21",
+      "activityDatePrecision": "approximate",
+      "dateLabel": "Physical mobility window: 10–21 May · exact week to be confirmed"
     }
   ],
   "relationships": [
@@ -21793,6 +22053,66 @@
       "label": "Organised through the INGENIUM Chess Club",
       "explanation": "The official source identifies this connection.",
       "dataClassification": "verified"
+    },
+    {
+      "id": "rel-course-taste-bulgarian-culture-and-language-university-mus",
+      "source": "course-taste-bulgarian-culture-and-language",
+      "target": "university-mus",
+      "type": "hosted_by",
+      "label": "Hosted by",
+      "explanation": "A Taste of Bulgarian Culture and Language is hosted by Medical University Sofia.",
+      "sourceIds": [
+        "review-20261224-bulgarian-culture"
+      ],
+      "dataClassification": "verified"
+    },
+    {
+      "id": "rel-bip-rouen-eu-theory-2027-university-urn",
+      "source": "bip-rouen-eu-theory-2027",
+      "target": "university-urn",
+      "type": "hosted_by",
+      "label": "Hosted by",
+      "explanation": "Theory and Practice of the European Union is hosted by University of Rouen Normandy.",
+      "sourceIds": [
+        "review-20261224-theory-and-practice-of-the-european-union"
+      ],
+      "dataClassification": "verified"
+    },
+    {
+      "id": "rel-bip-focus-2027-university-xamk",
+      "source": "bip-focus-2027",
+      "target": "university-xamk",
+      "type": "hosted_by",
+      "label": "Hosted by",
+      "explanation": "FOCUS — Fostering Optimal Competencies for University Study is hosted by South-Eastern Finland University of Applied Sciences.",
+      "sourceIds": [
+        "review-20261224-bip-focus-fostering-optimal-competencies-for-university-study"
+      ],
+      "dataClassification": "verified"
+    },
+    {
+      "id": "rel-bip-back-to-futures-2027-university-hka",
+      "source": "bip-back-to-futures-2027",
+      "target": "university-hka",
+      "type": "hosted_by",
+      "label": "Hosted by",
+      "explanation": "Back to the Future(s) — Young Perspectives on Society, Media and Change in Europe is hosted by Karlsruhe University of Applied Sciences.",
+      "sourceIds": [
+        "review-20261224-bip-back-to-the-futures-young-perspectives-on-society-media-and-change-in-europe"
+      ],
+      "dataClassification": "verified"
+    },
+    {
+      "id": "rel-bip-marine-electrical-2027-university-xamk",
+      "source": "bip-marine-electrical-2027",
+      "target": "university-xamk",
+      "type": "hosted_by",
+      "label": "Hosted by",
+      "explanation": "Marine Electrical Systems through Engine Room Simulation is hosted by South-Eastern Finland University of Applied Sciences.",
+      "sourceIds": [
+        "review-20261224-bip-marine-electrical-systems-through-engine-room-simulation"
+      ],
+      "dataClassification": "verified"
     }
   ],
   "sources": [
@@ -24005,6 +24325,197 @@
       "url": "https://campus.tuiasi.ro/04/11/2026/ingenium-chess-tournament-concurs-online-de-sah-intre-10-universitati-din-europa-editia-a-ii-a/",
       "publisher": "TUIASI student campus",
       "verifiedAt": "2026-11-16"
+    },
+    {
+      "id": "review-20261224-partnerships",
+      "title": "Student Partnerships overview",
+      "kind": "Official INGENIUM webpage",
+      "url": "https://ingenium-university.eu/ingenium-student-partnerships2/",
+      "verifiedAt": "2026-12-24",
+      "notes": "The overview marks Round 1 closed and lists 8 December as its final deadline."
+    },
+    {
+      "id": "review-20261224-partnerships-call",
+      "title": "Student Partnerships detailed call",
+      "kind": "Official INGENIUM webpage",
+      "url": "https://ingenium-university.eu/ingenium-student-partnerships2/2026-2027-call/",
+      "verifiedAt": "2026-12-24",
+      "notes": "Application instructions give 8 December at 23:59 CET. A timeline item gives 1 December at 23:59 CET. Round 2 is scheduled for April 2027."
+    },
+    {
+      "id": "review-20261224-local-events",
+      "title": "Local Student Events call",
+      "kind": "Official INGENIUM webpage",
+      "url": "https://ingenium-university.eu/students/ingenium-european-campus/ingenium-local-student-events/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "review-20261224-nature-based-social-care",
+      "title": "Nature-based Wellbeing in Social Care",
+      "kind": "Official INGENIUM webpage",
+      "url": "https://ingenium-university.eu/courses/nature-based-social-care/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "review-20261224-business-model-canvas",
+      "title": "INGENIUM Business Model Canvas Resource",
+      "kind": "Official INGENIUM webpage",
+      "url": "https://ingenium-university.eu/courses/business-model-canvas/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "review-20261224-gender-scape-a-serious-game-about-gender-equality",
+      "title": "GendEr SCAPE – A Serious Game about Gender Equality",
+      "kind": "Official INGENIUM webpage",
+      "url": "https://ingenium-university.eu/courses/gender-scape-a-serious-game-about-gender-equality/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "review-20261224-course-taste-german-culture-and-language",
+      "title": "A Taste of German Culture and Language.",
+      "kind": "Official INGENIUM webpage",
+      "url": "https://ingenium-university.eu/courses/a-taste-of-german-culture-and-language/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "review-20261224-course-taste-finnish-culture-and-language",
+      "title": "A Taste of Finnish Culture and Language",
+      "kind": "Official INGENIUM webpage",
+      "url": "https://ingenium-university.eu/courses/a-taste-of-finnish-culture-and-language/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "review-20261224-course-taste-french-culture-and-language",
+      "title": "A Taste of French Culture and Language",
+      "kind": "Official INGENIUM webpage",
+      "url": "https://ingenium-university.eu/courses/a-taste-of-french-culture-and-language/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "review-20261224-learning-swedish-culture-language",
+      "title": "A Taste of Swedish Culture and Language",
+      "kind": "Official INGENIUM webpage",
+      "url": "https://ingenium-university.eu/courses/a-taste-of-swedish-culture-and-language/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "review-20261224-course-taste-greek-language-and-culture",
+      "title": "Α taste of Greek Language and Culture",
+      "kind": "Official INGENIUM webpage",
+      "url": "https://ingenium-university.eu/courses/%ce%b1-taste-of-greek-culture-and-language/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "review-20261224-course-taste-romanian-language-and-culture",
+      "title": "A Taste of Romanian Language and Culture",
+      "kind": "Official INGENIUM webpage",
+      "url": "https://ingenium-university.eu/courses/a-taste-of-romanian-language-and-culture/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "review-20261224-course-ecec-finland-jan-2027",
+      "title": "Early Childhood Education and Care in Finland — January 2027",
+      "kind": "Official INGENIUM webpage",
+      "url": "https://ingenium-university.eu/courses/early-childhood-education-and-care-ecec-in-finland-2/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "review-20261224-course-basics-media-education-jan-2027",
+      "title": "Basics of Media Education — January 2027",
+      "kind": "Official INGENIUM webpage",
+      "url": "https://ingenium-university.eu/courses/basics-of-media-education-2/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "review-20261224-course-using-wellbeing-skills-to-promote-studying-ability-jan-2027",
+      "title": "Using Wellbeing Skills to Promote Studying Ability — January 2027",
+      "kind": "Official INGENIUM webpage",
+      "url": "https://ingenium-university.eu/courses/using-wellbeing-skills-to-promote-studying-ability-2/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "review-20261224-bulgarian-culture",
+      "title": "A Taste of Bulgarian Culture and Language",
+      "kind": "Official INGENIUM webpage",
+      "url": "https://ingenium-university.eu/courses/a-taste-of-bulgarian-culture-and-language/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "review-20261224-community-questionnaire",
+      "title": "Academic Assembly and Community Questionnaire",
+      "kind": "Official INGENIUM webpage",
+      "url": "https://ingenium-university.eu/ingeniums-first-academic-assembly-the-community-takes-a-seat-at-the-table/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "review-20261224-bip-index",
+      "title": "INGENIUM BIP catalogue and home university application guidance",
+      "kind": "Official INGENIUM webpage",
+      "url": "https://ingenium-university.eu/students/ingenium-european-campus/short-term-mobility-opportunities/bips-2026-2027/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "review-20261224-theory-and-practice-of-the-european-union",
+      "title": "Theory and Practice of the European Union",
+      "kind": "Official INGENIUM webpage",
+      "url": "https://ingenium-university.eu/event/theory-and-practice-of-the-european-union/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "review-20261224-bip-focus-fostering-optimal-competencies-for-university-study",
+      "title": "FOCUS — Fostering Optimal Competencies for University Study",
+      "kind": "Official INGENIUM webpage",
+      "url": "https://ingenium-university.eu/event/bip-focus-fostering-optimal-competencies-for-university-study/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "review-20261224-bip-back-to-the-futures-young-perspectives-on-society-media-and-change-in-europe",
+      "title": "Back to the Future(s) — Young Perspectives on Society, Media and Change in Europe",
+      "kind": "Official INGENIUM webpage",
+      "url": "https://ingenium-university.eu/event/bip-back-to-the-futures-young-perspectives-on-society-media-and-change-in-europe/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "review-20261224-bip-marine-electrical-systems-through-engine-room-simulation",
+      "title": "Marine Electrical Systems through Engine Room Simulation",
+      "kind": "Official INGENIUM webpage",
+      "url": "https://ingenium-university.eu/event/bip-marine-electrical-systems-through-engine-room-simulation/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "review-20261224-bip-engage-enjoy",
+      "title": "Engage & Enjoy: an Inclusive and Multicultural INGENIUM Experience",
+      "kind": "Official INGENIUM webpage",
+      "url": "https://ingenium-university.eu/event/ingenium-inclusion-bip/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "review-20261224-bip-international-project-challenge",
+      "title": "International Project Challenge",
+      "kind": "Official INGENIUM webpage",
+      "url": "https://ingenium-university.eu/event/bip-international-project-challenge-ipc-an-integrated-cross-sector-and-international-collaborative-initiative/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "review-20261224-bip-medchem",
+      "title": "MedChem BIP: Exploring Medicinal Chemistry",
+      "kind": "Official INGENIUM webpage",
+      "url": "https://ingenium-university.eu/event/medchem-bip-exploring-medicinal-chemistry-a-hands-on-journey-for-future-scientists/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "review-20261224-bip-nature-wellbeing",
+      "title": "Nature-Based Wellbeing Experience",
+      "kind": "Official INGENIUM webpage",
+      "url": "https://ingenium-university.eu/event/bip-nature-based-wellbeing-experience/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "review-20261224-bip-community-youth",
+      "title": "School Community Development and Youth Work Approaches",
+      "kind": "Official INGENIUM webpage",
+      "url": "https://ingenium-university.eu/event/school-community-development-and-youth-work-approaches/",
+      "verifiedAt": "2026-12-24"
     }
   ],
   "calendarEvents": [
@@ -24051,16 +24562,6 @@
       "end": "2027-05-04"
     },
     {
-      "id": "bip-medchem-online_component",
-      "recordId": "bip-medchem",
-      "title": "Virtual component · MedChem BIP: Exploring Medicinal Chemistry",
-      "kind": "online_component",
-      "start": "2027-06-14",
-      "precision": "day",
-      "sourceUrl": "https://ingenium-university.eu/students/ingenium-european-campus/short-term-mobility-opportunities/bips-2026-2027/",
-      "end": "2027-06-18"
-    },
-    {
       "id": "bip-nature-wellbeing-online_component",
       "recordId": "bip-nature-wellbeing",
       "title": "Virtual component · Nature-Based Wellbeing Experience",
@@ -24068,16 +24569,6 @@
       "start": "2027-04-21",
       "precision": "day",
       "sourceUrl": "https://ingenium-university.eu/students/ingenium-european-campus/short-term-mobility-opportunities/bips-2026-2027/"
-    },
-    {
-      "id": "opportunity-student-partnerships-2627-round1-deadline",
-      "recordId": "opportunity-student-partnerships-2627-round1",
-      "title": "Final application deadline · Student Partnerships",
-      "kind": "deadline",
-      "start": "2026-12-01T23:59:00+01:00",
-      "precision": "instant",
-      "sourceUrl": "https://ingenium-university.eu/ingenium-student-partnerships2/2026-2027-call/",
-      "timezone": "Europe/Paris"
     },
     {
       "id": "opportunity-stories-on-screen-2026-deadline",
@@ -24177,6 +24668,61 @@
       "timezone": "Europe/Bucharest",
       "sourceUrl": "https://campus.tuiasi.ro/04/11/2026/ingenium-chess-tournament-concurs-online-de-sah-intre-10-universitati-din-europa-editia-a-ii-a/",
       "hostId": "university-tuiasi"
+    },
+    {
+      "id": "opportunity-student-partnerships-2627-round1-deadline",
+      "recordId": "opportunity-student-partnerships-2627-round1",
+      "title": "Student Partnerships Round 1 · disputed historical deadline",
+      "kind": "deadline",
+      "start": "2026-12-01",
+      "precision": "approximate",
+      "sourceUrl": "https://ingenium-university.eu/ingenium-student-partnerships2/2026-2027-call/",
+      "conflict": true,
+      "dateLabel": "1 or 8 December 2026 at 23:59 CET · official sources disagree",
+      "end": "2026-12-08"
+    },
+    {
+      "id": "bip-rouen-eu-theory-2027-online_component",
+      "recordId": "bip-rouen-eu-theory-2027",
+      "title": "EU Theory and Practice · online component",
+      "kind": "online_component",
+      "start": "2027-03-01",
+      "precision": "approximate",
+      "sourceUrl": "https://ingenium-university.eu/event/theory-and-practice-of-the-european-union/",
+      "dateLabel": "March 2027 · dates to be confirmed",
+      "end": "2027-03-31"
+    },
+    {
+      "id": "bip-focus-2027-online_component",
+      "recordId": "bip-focus-2027",
+      "title": "FOCUS · online component window",
+      "kind": "online_component",
+      "start": "2027-02-01",
+      "precision": "approximate",
+      "sourceUrl": "https://ingenium-university.eu/event/bip-focus-fostering-optimal-competencies-for-university-study/",
+      "dateLabel": "Online component window: 1 February–22 March · see session dates on the official page",
+      "end": "2027-03-22"
+    },
+    {
+      "id": "bip-back-to-futures-2027-online_component",
+      "recordId": "bip-back-to-futures-2027",
+      "title": "Back to the Future(s) · online component",
+      "kind": "online_component",
+      "start": "2027-01-01",
+      "precision": "approximate",
+      "sourceUrl": "https://ingenium-university.eu/event/bip-back-to-the-futures-young-perspectives-on-society-media-and-change-in-europe/",
+      "dateLabel": "January–May 2027 · see official schedule for individual sessions",
+      "end": "2027-05-31"
+    },
+    {
+      "id": "bip-medchem-online_component",
+      "recordId": "bip-medchem",
+      "title": "MedChem · virtual component",
+      "kind": "online_component",
+      "start": "2027-06-14",
+      "precision": "day",
+      "sourceUrl": "https://ingenium-university.eu/event/medchem-bip-exploring-medicinal-chemistry-a-hands-on-journey-for-future-scientists/",
+      "end": "2027-06-18"
     }
   ]
 }

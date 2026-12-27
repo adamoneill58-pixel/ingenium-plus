@@ -8,6 +8,7 @@ import {
   ChevronRight,
 } from "lucide-react";
 import {
+  availability,
   calendarDay,
   discover,
   type DiscoveryFilters,
@@ -329,19 +330,25 @@ export function CalendarWorkspace({
             <article className="calendar-entry" key={e.id}>
               <div className="date-block">
                 <small>
-                  {e.precision === "approximate"
-                    ? "WINDOW"
-                    : calendarDay(e).slice(0, 7)}
+                  {e.conflict
+                    ? "CHECK"
+                    : e.precision === "approximate"
+                      ? "WINDOW"
+                      : calendarDay(e).slice(0, 7)}
                 </small>
                 <strong>
-                  {e.precision === "approximate"
-                    ? "~"
-                    : calendarDay(e).slice(8, 10)}
+                  {e.conflict
+                    ? "?"
+                    : e.precision === "approximate"
+                      ? "~"
+                      : calendarDay(e).slice(8, 10)}
                 </strong>
               </div>
               <div className="calendar-entry-body">
                 <span className="eyebrow">
                   {e.kind.replace(/_/g, " ")}
+                  {e.kind === "deadline" && record &&
+                  availability(record).value === "closed" ? " · CLOSED" : ""}
                   {e.sample ? " · FICTIONAL SAMPLE" : ""}
                 </span>
                 <h3>{e.title}</h3>

@@ -37,13 +37,19 @@ const catalogue = JSON.parse(
   await readFile(new URL("../data/catalogue/v2.json", import.meta.url), "utf8"),
 );
 
-test("November calls distinguish upcoming windows, closed selections and confirmed final deadlines", () => {
+test("Reviewed calls distinguish closure, upcoming windows and disputed deadlines", () => {
   validateDataset(catalogue);
   const byId = new Map(catalogue.records.map((item) => [item.id, item]));
   const partnership = byId.get("opportunity-student-partnerships-2627-round1");
-  assert.equal(domain.availability(partnership, "2026-11-06").value, "open");
-  assert.equal(partnership.applicationDeadline, "2026-12-01");
-  assert.equal(domain.availability(partnership, "2026-12-02").value, "closed");
+  assert.deepEqual(domain.availability(partnership, "2026-12-24"), {
+    value: "closed", label: "Closed", conflict: true,
+  });
+  assert.equal(partnership.applicationDeadline, undefined);
+  const disputedDeadline = domain.allCalendarEntries(catalogue.records, catalogue.calendarEvents)
+    .find((entry) => entry.id === `${partnership.id}-deadline`);
+  assert.equal(disputedDeadline.conflict, true);
+  assert.throws(() => ical.makeCalendar(disputedDeadline, 7), /conflicting/);
+  assert.equal(domain.discover([partnership], { status: "open" }, "2026-12-24").length, 0);
   const educationEoi = byId.get("opportunity-education-call-eoi-2026");
   assert.equal(educationEoi.applicationDeadline, "2026-11-18");
   assert.equal(domain.availability(educationEoi, "2026-11-18").value, "open");
@@ -55,7 +61,6 @@ test("November calls distinguish upcoming windows, closed selections and confirm
   ]) {
     const course = byId.get(id);
     assert.equal(course.applicationDeadline, "2026-12-16", id);
-    assert.equal(domain.availability(course, "2026-11-16").value, "open", id);
     assert.equal(domain.availability(course, "2026-12-17").value, "closed", id);
   }
   const nature = byId.get("microcredential-nature-based-social-care");

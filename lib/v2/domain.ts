@@ -37,6 +37,8 @@ export function availability(
       (record.statusOverride === "Verification required" ||
         record.status === "Verification required")) ||
     Boolean(record.sourceConflict);
+  if (record.availabilityStatus === "closed")
+    return { value: "closed" as Availability, label: "Closed", conflict };
   if (conflict)
     return {
       value: "unknown" as Availability,
@@ -78,9 +80,7 @@ export function availability(
         ? "Closing soon"
         : value === "open"
           ? "Open"
-          : value === "closed"
-            ? "Closed"
-            : "Status unknown",
+          : "Status unknown",
     conflict: false,
   };
 }
