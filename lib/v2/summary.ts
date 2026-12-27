@@ -36,6 +36,7 @@ export function summary(r: Entity): Entity {
     confidence: r.confidence,
     dataClassification: r.dataClassification,
     sourceConflict: r.sourceConflict,
+    conflictingFields: r.conflictingFields,
     availabilityStatus: r.availabilityStatus,
     deadlineTimezone: r.deadlineTimezone,
   };

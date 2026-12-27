@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "origin": "public-fixture",
+  "rows": [
+    {
+      "externalId": "rouen-eu-workload-note",
+      "kind": "record",
+      "id": "bip-rouen-eu-theory-2027",
+      "owner": "Rouen programme organiser",
+      "checkedAt": "2026-12-24",
+      "reason": "Demonstrate staging a wording change from the currently published programme page.",
+      "source": {
+        "id": "review-20261224-theory-and-practice-of-the-european-union",
+        "url": "https://ingenium-university.eu/event/theory-and-practice-of-the-european-union/",
+        "title": "Theory and Practice of the European Union"
+      },
+      "changes": {
+        "workload": { "from": null, "to": "Confirm the virtual sessions in March and attendance in Rouen from 19 to 23 April with the organiser." }
+      }
+    },
+    {
+      "externalId": "round1-date-discrepancy",
+      "kind": "calendar",
+      "id": "opportunity-student-partnerships-2627-round1-deadline",
+      "owner": "Alliance Student Partnerships team",
+      "checkedAt": "2026-12-24",
+      "reason": "The instructions and timeline still show different deadlines for the same closed call.",
+      "observation": "source-conflict",
+      "source": {
+        "id": "review-20261224-partnerships-call",
+        "url": "https://ingenium-university.eu/ingenium-student-partnerships2/2026-2027-call/",
+        "title": "Student Partnerships detailed call"
+      }
+    }
+  ]
+}

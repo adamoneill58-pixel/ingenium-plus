@@ -514,6 +514,9 @@
         "review-20261106-cf09e3992236",
         "bips-2627",
         "review-20261224-bip-index"
+      ],
+      "conflictingFields": [
+        "credits"
       ]
     },
     {
@@ -8345,7 +8348,10 @@
           "note": "The Alliance closes the round. The detailed call still publishes two dates for the final application."
         }
       ],
-      "dateLabel": "Implementation window: 1 January–15 July 2027"
+      "dateLabel": "Implementation window: 1 January–15 July 2027",
+      "conflictingFields": [
+        "deadline"
+      ]
     },
     {
       "id": "course-irish-culture-language",
@@ -9601,7 +9607,9 @@
       "sourceId": "review-20261224-theory-and-practice-of-the-european-union",
       "sourceIds": [
         "review-20261224-theory-and-practice-of-the-european-union",
-        "review-20261224-bip-index"
+        "review-20261224-bip-index",
+        "review-20261224-mtu-bip-guidance",
+        "review-20261224-student-calendar-offices"
       ],
       "officialUrl": "https://ingenium-university.eu/event/theory-and-practice-of-the-european-union/",
       "universityIds": [
@@ -9620,7 +9628,7 @@
         "Law"
       ],
       "academicLevel": "Bachelor / Master",
-      "eligibility": "Check programme prerequisites and the nomination route with your home university.",
+      "eligibility": "The host lists Bachelor’s and Master’s students and names Oviedo, Crete and Ud’A as sending partners. Confirm local eligibility, nomination and deadline with your home university.",
       "deliveryMode": "Blended",
       "mobilityType": "Short-term physical mobility plus virtual learning",
       "language": "English",
@@ -24515,6 +24523,21 @@
       "title": "School Community Development and Youth Work Approaches",
       "kind": "Official INGENIUM webpage",
       "url": "https://ingenium-university.eu/event/school-community-development-and-youth-work-approaches/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "review-20261224-mtu-bip-guidance",
+      "title": "MTU general BIP information and contact form",
+      "kind": "Public university guidance",
+      "url": "https://www.mymtu.ie/news/2026/ingenium-bip/",
+      "verifiedAt": "2026-12-24",
+      "notes": "Provides general MTU information. Individual Rouen eligibility and nomination dates need local confirmation."
+    },
+    {
+      "id": "review-20261224-student-calendar-offices",
+      "title": "Alliance student calendar and local offices",
+      "kind": "Official INGENIUM webpage",
+      "url": "https://ingenium-university.eu/students/ingenium-european-campus/",
       "verifiedAt": "2026-12-24"
     }
   ],

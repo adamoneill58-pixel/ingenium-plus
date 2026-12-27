@@ -36,7 +36,9 @@ export function availability(
     ((!record.availabilityStatus || record.availabilityStatus === "unknown") &&
       (record.statusOverride === "Verification required" ||
         record.status === "Verification required")) ||
-    Boolean(record.sourceConflict);
+    (record.conflictingFields
+      ? record.conflictingFields.some((field) => field === "availability" || field === "deadline")
+      : Boolean(record.sourceConflict));
   if (record.availabilityStatus === "closed")
     return { value: "closed" as Availability, label: "Closed", conflict };
   if (conflict)
@@ -84,6 +86,10 @@ export function availability(
     conflict: false,
   };
 }
+function calendarConflict(record: Entity, kind: CalendarEntry["kind"]): boolean {
+  return record.conflictingFields?.includes(kind) ?? availability(record).conflict;
+}
+
 export function calendarEntries(records: Entity[]): CalendarEntry[] {
   return records.flatMap((r) => {
     if (!r.officialUrl?.startsWith("https://") || r.type === "university")
@@ -94,7 +100,6 @@ export function calendarEntries(records: Entity[]): CalendarEntry[] {
       sourceUrl: r.officialUrl,
       hostId: r.hostUniversityId,
       sample: r.dataClassification === "sample",
-      conflict: availability(r).conflict,
     };
     const entries: CalendarEntry[] = [];
     if (
@@ -107,6 +112,7 @@ export function calendarEntries(records: Entity[]): CalendarEntry[] {
         ...common,
         id: `${r.id}-activity`,
         kind: "activity",
+        conflict: calendarConflict(r, "activity"),
         start: r.startDate,
         end: r.endDate,
         precision: r.activityDatePrecision,
@@ -118,6 +124,7 @@ export function calendarEntries(records: Entity[]): CalendarEntry[] {
         id: `${r.id}-deadline`,
         title: `Application deadline · ${r.title}`,
         kind: "deadline",
+        conflict: calendarConflict(r, "deadline"),
         start: r.applicationDeadline,
         precision: "day",
         timezone: r.deadlineTimezone,
@@ -264,16 +271,15 @@ export function allCalendarEntries(
   imported: CalendarEntry[] = [],
 ) {
   const ids = new Set(imported.map((e) => e.id));
+  const byId = new Map(records.map((record) => [record.id, record]));
   return [
-    ...imported.map((e) => ({
-      ...e,
-      conflict:
-        e.conflict ||
-        Boolean(
-          records.find((r) => r.id === e.recordId) &&
-          availability(records.find((r) => r.id === e.recordId)!).conflict,
-        ),
-    })),
+    ...imported.map((entry) => {
+      const record = byId.get(entry.recordId);
+      return {
+        ...entry,
+        conflict: Boolean(entry.conflict || (record && calendarConflict(record, entry.kind))),
+      };
+    }),
     ...calendarEntries(records).filter((e) => !ids.has(e.id)),
   ];
 }

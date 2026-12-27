@@ -65,6 +65,7 @@ export interface Entity {
   availability?: string;
   availabilityStatus?: "open" | "closed" | "unknown";
   sourceConflict?: boolean;
+  conflictingFields?: ("availability" | "deadline" | "activity" | "online_component" | "nomination" | "application_window" | "credits")[];
   deadlineTimezone?: string;
   activityDatePrecision?: "day" | "approximate";
   lastChecked?: string;

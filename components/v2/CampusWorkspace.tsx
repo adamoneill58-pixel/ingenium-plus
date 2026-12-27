@@ -301,7 +301,7 @@ export function CampusWorkspace({
             </button>
           ))}
           <Link
-            href={`/calendar?${new URLSearchParams({ ...Object.fromEntries(Object.entries(filters).filter(([, v]) => Boolean(v))), ...(selected ? { node: selected } : {}) })}`}
+            href={`/calendar?${new URLSearchParams({ ...Object.fromEntries(Object.entries(filters).filter(([, v]) => Boolean(v))), ...(selected ? { node: selected } : {}), view })}`}
           >
             Calendar ↗
           </Link>

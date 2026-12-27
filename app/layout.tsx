@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { pilotWindow } from "@/lib/v2/window";
 import type { Metadata } from "next";
 import "@fontsource/montserrat/400.css";
@@ -62,6 +63,11 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <PilotContext enabled={pilotEnabled}>
         <SimulationProvider>
         <SiteHeader />
+        {process.env.VERCEL_ENV === "preview" && (
+          <nav className="pilot-preview-nav" aria-label="Testing navigation">
+            <Link href="/field-test">Testing tasks</Link>
+          </nav>
+        )}
         {children}
         <SiteFooter />
         </SimulationProvider>

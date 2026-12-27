@@ -67,3 +67,34 @@ test("the Vercel entrypoint preserves restricted and paused routes", async () =>
   assert.equal(response.status, 503);
   assert.match(await response.text(), /Pilot service is unavailable or not configured/);
 });
+
+test("preview renders student tasks, review links, route options and searchable help", async () => {
+  const original = process.env.VERCEL_ENV;
+  process.env.VERCEL_ENV = "preview";
+  try {
+    const field = await request("/field-test");
+    assert.equal(field.status, 200);
+    const taskHtml = await field.text();
+    assert.match(taskHtml, /Find an online opportunity/);
+    assert.match(taskHtml, /Plan a BIP/);
+    assert.match(taskHtml, /Check conflicting dates/);
+    const review = await request("/field-test/review");
+    assert.equal(review.status, 200);
+    const reviewHtml = await review.text();
+    const rows = reviewHtml.slice(reviewHtml.indexOf("Listings under review"), reviewHtml.indexOf("Closed comparison case"));
+    assert.equal([...rows.matchAll(/href="\/records\//g)].length, 21);
+    assert.match(reviewHtml, /Open primary source/);
+    const canvas = await (await request("/records/business-model-canvas")).text();
+    assert.match(canvas, /Home university/);
+    assert.match(canvas, /option value="university-mtu"/);
+    const help = await (await request("/student-help")).text();
+    assert.match(help, /type="search"/);
+    assert.match(help, /Who confirms credits and academic recognition/);
+    process.env.VERCEL_ENV = "production";
+    assert.equal((await request("/field-test")).status, 404);
+    assert.equal((await request("/field-test/review")).status, 404);
+  } finally {
+    if (original === undefined) delete process.env.VERCEL_ENV;
+    else process.env.VERCEL_ENV = original;
+  }
+});

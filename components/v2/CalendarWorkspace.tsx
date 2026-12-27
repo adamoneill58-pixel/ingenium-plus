@@ -35,6 +35,7 @@ export function CalendarWorkspace({
   );
   const [filters, setFilters] = useState<DiscoveryFilters>({});
   const [selected, setSelected] = useState("");
+  const [discoveryView, setDiscoveryView] = useState("");
   const [ready, setReady] = useState(false);
   const host = filters.university ?? "";
   const query = filters.query ?? "";
@@ -58,6 +59,7 @@ export function CalendarWorkspace({
       Object.entries(filters).filter(([, v]) => Boolean(v)),
     ),
     ...(selected ? { node: selected } : {}),
+    ...(discoveryView ? { view: discoveryView } : {}),
   }).toString();
   useEffect(() => {
     const restore = () => {
@@ -78,6 +80,8 @@ export function CalendarWorkspace({
         if (p.has(k)) f[k] = p.get(k) ?? "";
       setFilters(f);
       setSelected(p.get("node") ?? "");
+      const view = p.get("view");
+      setDiscoveryView(view === "list" || view === "network" || view === "map" ? view : "");
       setReady(true);
     };
     queueMicrotask(restore);
@@ -112,7 +116,8 @@ export function CalendarWorkspace({
           (e) =>
             true &&
             (mode !== "deadlines" ||
-              (e.kind !== "activity" && calendarDay(e) >= today)) &&
+              (["deadline", "application_window", "nomination"].includes(e.kind) &&
+                !e.conflict && calendarDay(e) >= today)) &&
             (mode !== "month" ||
               calendarDay(e).slice(0, 7) === month ||
               Boolean(

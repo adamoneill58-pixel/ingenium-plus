@@ -17,6 +17,9 @@ import { EntityCard } from "@/components/EntityCard";
 import { AvailabilityBadge } from "@/components/v2/AvailabilityBadge";
 import { Useful } from "@/components/v2/PilotContext";
 import { RecordActions } from "@/components/RecordActions";
+import { StudentNextStep } from "@/components/v2/StudentNextStep";
+import { allCalendarEntries, availability } from "@/lib/v2/domain";
+import { comparisonId, pilotById } from "@/lib/v2/student-pilot";
 
 import { typeLabels } from "@/lib/labels";
 import type { SampleChat } from "@/lib/v15-data";
@@ -53,6 +56,16 @@ export default async function RecordPage({
   );
   const entity = dataset.records.find((record) => record.slug === slug);
   if (!entity) notFound();
+  const review = pilotById.get(entity.id);
+  const studentDecision = Boolean(review || entity.id === comparisonId);
+  const closed = availability(entity).value === "closed";
+  const dates = studentDecision
+    ? allCalendarEntries([entity], (dataset.calendarEvents ?? []).filter((entry) => entry.recordId === entity.id))
+    : [];
+  const universities = dataset.records
+    .filter((record) => record.type === "university")
+    .map((record) => ({ id: record.id, label: record.shortTitle ?? record.title }))
+    .sort((a, b) => a.label.localeCompare(b.label));
 
   const relationships = getRelationshipsForEntity(
     entity.id,
@@ -92,7 +105,8 @@ export default async function RecordPage({
         <p>{entity.studentSummary}</p>
         <RecordActions entity={entity} />
         <Useful id={entity.id} />
-        {entity.officialUrl && (
+        {studentDecision && <a className="button button--primary" href="#opportunity-next-step">Check your next step</a>}
+        {entity.officialUrl && !studentDecision && (
           <a
             className="button button--primary"
             href={entity.officialUrl}
@@ -107,6 +121,27 @@ export default async function RecordPage({
 
       <div className="record-layout">
         <article className="record-content">
+          {studentDecision && (
+            <StudentNextStep key={entity.id} record={{ id: entity.id, type: entity.type, officialUrl: entity.officialUrl }} universities={universities} closed={closed} />
+          )}
+          {dates.length > 0 && (
+            <section aria-labelledby="important-dates-heading">
+              <h2 id="important-dates-heading">Important dates</h2>
+              <ul>
+                {dates.map((entry) => (
+                  <li key={entry.id}>
+                    <strong>{entry.kind === "activity" ? (entity.type === "bip" ? "Physical component" : "Activity") : entry.kind.replaceAll("_", " ")}. </strong>
+                    {entry.dateLabel ?? [entry.start, entry.end].filter(Boolean).join(" to ")}
+                    {entry.conflict && " · disputed"}
+                    {!entry.conflict && entry.precision !== "approximate" && (
+                      <> · <a href={`/api/v2/calendar?id=${encodeURIComponent(entry.id)}`}>Export date</a></>
+                    )}
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+
           {entity.fullDescription && (
             <section>
               <span className="eyebrow">Overview</span>
@@ -159,13 +194,24 @@ export default async function RecordPage({
                   <dd>{entity.applicationDeadline}</dd>
                 </>
               )}
-              {entity.ects && (
+              {entity.conflictingFields?.includes("credits") ? (
+                <><dt>Credit</dt><dd>Official sources disagree. Confirm the value with the programme coordinator.</dd></>
+              ) : entity.ects ? (
                 <>
                   <dt>
                     <BookOpen aria-hidden="true" />
                     Credit
                   </dt>
                   <dd>{entity.ects} ECTS</dd>
+                </>
+              ) : entity.ects === 0 && studentDecision ? (
+                <><dt>Credit</dt><dd>0 ECTS. Check the course description for any badge or completion record.</dd></>
+              ) : null}
+              {studentDecision && (
+                <>
+                  <dt>Workload</dt><dd>{entity.workload ?? "Check expected time and attendance with the organiser."}</dd>
+                  <dt>Cost and support</dt><dd>{entity.funding ?? "Check costs and support with the organiser or your home office."}</dd>
+                  {entity.type === "bip" && <><dt>Recognition</dt><dd>Ask your home university about recognition and the learning agreement.</dd></>}
                 </>
               )}
               {entity.academicLevel && (
@@ -334,6 +380,7 @@ export default async function RecordPage({
           <ShieldCheck aria-hidden="true" />
           <span className="eyebrow">Evidence and freshness</span>
           <h2>Check the source</h2>
+          {review && <p>Responsible office or role: {review.owner}.</p>}
           <p>
             <strong>{entity.confidence} confidence</strong> · human verification{" "}
             {entity.lastVerified}
