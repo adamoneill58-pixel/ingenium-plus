@@ -26,4 +26,20 @@ Read A1 roadmap and A2 delivery brief through authorised Drive; source documents
 
 ## Resume instructions
 
+## First protected review preview — observed
+
+- Application commit **`186f8e52b0fc99eedb6d1ec805fef6656efd67d5`**; draft PR [#3](https://github.com/adamoneill58-pixel/ingenium-plus/pull/3), open and unmerged.
+- Automatic Git preview **READY**, deployment `dpl_HS1ZrzwEuYPYTBvQvijoexLLEiLW`, [review journey](https://ingeniumplus-g2vpyo3xa-a0-n.vercel.app/explore?query=business&view=network&home=university-mtu&node=initiative-bmc&to=platform-education). Git branch and full SHA match the tested application commit. Both GitHub verify runs pass: `52566624374` and `52566657749`.
+- Actual Safari rendered preview: public default, BMC focus, reviewed route, source inspector, MTU home retained into canonical detail, official request CTA, return-to-graph link and aggregate overview. Authentication protection retained; existing authorised Vercel browser session used.
+- Authenticated connector HTTP checks: network **200**, 268 graph nodes (258 records + 10 calculated topic aggregates), zero people, 16 reviewed edges; snapshot `release-snapshot:be7b40d833b4dbb2`. Round 1 disputed ICS **422**, confirmed Rouen activity ICS **200**, preview field-test **200**, protected dashboard **401**, paused legacy session **403**.
+- Production alias rechecked after feature push: still **`dpl_CiLPjfHst6GhbsSi4xCVdoQ12ss4`**. No merge or production promotion.
+
+Next independent implementation tasks (P0 remains in progress):
+
+1. Complete Appendix A source reads (A1–A3 and A5–A7 read; A4/A8–A19, applicable Gmail context and reviewed local application/budget still pending), central and all-ten-local source sweeps, fresh 20-record critical-field dispositions and category/host coverage. Resolve the two source-health 404s through evidence, not deletion.
+2. Refine graph lenses as shared semantic filters, restore all discovery filters through detail round trips, validate every relation contract/scope, group/viewport/pin/back/empty/failure journeys and controlled overview readability. Measure browser performance and full keyboard/screen-reader/zoom/reduced-motion behaviour. Expand the traversable synthetic benchmark; current larger no-route fixture is not a worst-case path test.
+3. Make the public shortlist/compare/semester planner immediate at `/my-campus` (currently behind a disclosure after PersonalCampus simulation), preserve that simulation in an explicit demo route/disclosure, add confirmed overlap handling and broader recognition/cost comparisons. Recheck worksheet assumptions for already-covered costs in the pre-payment due amount; run a full input/clear browser journey. Extend public staged import with reviewed relationship assertions and the UOC/WP3 sample/ELM mapping contract.
+
+The next checkpoint should be another scoped tested increment on this branch. Existing public pilot routes and all private boundaries must keep working. No actual participants, award, owner commitment or institutional integration is established by this checkpoint.
+
 Read this file and `ACCEPTANCE.md`, check branch/status and recent commits, then continue active increment. Never infer participant testing or institutional approval from engineering tests. Current actual participants: **not tested / no results collected**. No spend, outreach, forms submitted, institutional integration or production release.

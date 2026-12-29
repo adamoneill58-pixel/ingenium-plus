@@ -24,7 +24,7 @@
 | Q01 | FAIL | §15 tests | Baseline 116 PASS; candidate 133 PASS + lint/typecheck/build. URL syntax passes; live sweep has 2 unresolved 404s. See VERIFICATION-2026-12-29.md |
 | Q02 | FAIL | §15 browser | Safari baseline/candidate, 375x667 inspector, source focus/Escape, List/Map/Calendar observed. Complete keyboard/a11y/error/worksheet journeys pending |
 | Q03 | FAIL | §15 performance | Baseline gzip 334138; candidate 344797. Node p95 measurements recorded; browser and traversable larger-fixture profiling outstanding |
-| Q04 | FAIL | §15 review preview | Correct Git project and production main confirmed live. Feature push/READY SHA/PR/rendered preview pending |
+| Q04 | PASS | §15 review preview | SHA 186f8e52, dpl_HS1ZrzwEuYPYTBvQvijoexLLEiLW READY, both GitHub verify runs PASS, draft PR #3, actual Safari preview + protected API/ICS checks. Production unchanged. Applies to this first increment; full P0 still open |
 | E01 | BLOCKED | §16 field test | Existing task pack retained. Recruitment/consent/actual people conditional; zero results invented |
 | E02 | FAIL | §19 handover | Checkpoint and restored pilot handover present; source register/ADR/owner contract pending |
 

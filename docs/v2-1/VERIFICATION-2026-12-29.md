@@ -62,3 +62,11 @@ Not yet measured: complete keyboard-only journey, screen-reader/axe audit, 200% 
 Baseline checkpoint commit `c8ed124` preserves the old handover. The tested implementation will be pushed only to the feature branch for a protected automatic preview. Preview URL/ID, matching SHA, Git checks and rendered preview must be recorded after they are actually observed. Until then Q04 is not passed.
 
 Existing production alias was verified at `dpl_CiLPjfHst6GhbsSi4xCVdoQ12ss4`. No main merge or production promotion is authorised. Roll back this feature increment by a reviewed revert on the feature branch; do not reset the older checkout or manipulate production aliases. Complete Appendix A/all-ten-campus research, twenty-listing field audit, remaining graph/URL/accessibility/planner acceptance and owner contracts before calling P0 complete.
+
+### Observed preview receipt
+
+Application SHA `186f8e52b0fc99eedb6d1ec805fef6656efd67d5`: automatic preview `dpl_HS1ZrzwEuYPYTBvQvijoexLLEiLW` **READY** at `https://ingeniumplus-g2vpyo3xa-a0-n.vercel.app`. Build duration approximately 92 seconds from Vercel timestamps. Both GitHub verify jobs pass (`52566624374`, `52566657749`). Draft PR [#3](https://github.com/adamoneill58-pixel/ingenium-plus/pull/3) remains unmerged.
+
+Safari rendered the actual protected preview, the BMC route/evidence inspector, canonical detail with MTU preselected and official CTA, and return link into the public graph. Authenticated connector checks confirm typed network 200 (zero people), disputed Round 1 calendar 422, confirmed Rouen calendar 200 with VCALENDAR, field-test 200, dashboard 401 and private legacy session 403. Production alias was rechecked after this preview and still resolves to `dpl_CiLPjfHst6GhbsSi4xCVdoQ12ss4`.
+
+The subsequent documentation checkpoint may have its own automatic preview. The application SHA above is the exact code that received the manual browser and HTTP verification recorded here.
