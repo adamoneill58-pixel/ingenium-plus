@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import type { Entity } from "@/lib/data";
 import { businessModelId, comparisonId, studentRoute } from "@/lib/v2/student-pilot";
@@ -14,6 +14,7 @@ export function StudentNextStep({ record, universities, closed }: {
   closed: boolean;
 }) {
   const [home, setHome] = useState("");
+  useEffect(()=>{const id=new URLSearchParams(location.search).get("home");if(universities.some((u)=>u.id===id))queueMicrotask(()=>setHome(id!));},[universities]);
   const route = studentRoute(record, home);
   const usesHomeRoute = !closed && (record.type === "bip" || record.id === businessModelId);
   return (

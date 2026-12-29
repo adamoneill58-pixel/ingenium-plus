@@ -126,6 +126,13 @@ export interface Relationship {
   sourceIds?: string[];
   dataClassification?: DataClassification;
   date?: string;
+  /** Claim-level review. Legacy "verified" classification alone is not evidence. */
+  evidenceStatus?: "verified" | "derived" | "needs_review" | "conflicting" | "proposed" | "simulated";
+  assertion?: string;
+  scope?: string;
+  checkedAt?: string;
+  validUntil?: string;
+  owner?: string;
 }
 
 export interface Journey {

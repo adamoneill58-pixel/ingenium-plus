@@ -4,27 +4,27 @@
 
 | ID | Status | Specification / affected implementation | Evidence and next action |
 | --- | --- | --- | --- |
-| G01 | FAIL | §6.3 public default / CampusWorkspace, Explore | Remove public persona/people defaults, retain explicit simulation |
+| G01 | PASS | §6.3 public default / CampusWorkspace, Explore | 133-test candidate and Safari: public default, 258 records, no persona, visible separate simulation opt-in |
 | G02 | FAIL | §6.5 projection / graph.ts, NetworkCanvas | Test bounded overview, one-result search, accurate matches/context |
 | G03 | FAIL | §6.6 interaction / NetworkCanvas | Test mounted renderer, groups, depth 1–3, pin/back/fit/zoom |
 | G04 | FAIL | §6.4 semantics / graph.ts, network API, v2.json | Audit legacy edges, verify typed edge evidence and quarantine |
 | G05 | FAIL | §6.5 trace / graph.ts | Direct/inverse/alternate/no-route/scope/hub/cycle tests and browser |
 | G06 | FAIL | §10 state / CampusWorkspace, CalendarWorkspace | Query round trip, back/reload and view match counts |
 | G07 | FAIL | §6.6 accessibility / graph explorer | HTML relational actions, mobile/keyboard/zoom/reduced motion checks |
-| D01 | FAIL | §7 schema and privacy | Before/after graph audit and validation required |
+| D01 | FAIL | §7 schema and privacy | Before/after and 1,145 per-edge dispositions in docs/data-reviews/2026-12-29-graph.json; validator and privacy tests pass. Remaining individual source reviews held |
 | D02 | FAIL | §8–9 20 records and source sweep | Existing register retained; fresh review, all ten local sweeps pending |
-| D03 | FAIL | §9 BMC / student-pilot | MTU form, HKA conflicting instructions and other-partner login checks |
+| D03 | PASS | §9 BMC / student-pilot | 29 Dec browser: MTU institutional login boundary; HKA form now says use SSO. Official LMS login boundary checked. Route regression tests pass; no submission |
 | D04 | FAIL | §9 Rouen | Source rechecked; UI/graph sending partners and physical/virtual tests pending |
 | D05 | FAIL | §9 conflict cases | Existing field-specific guards retained; recheck all source cases |
 | D06 | FAIL | §7/10 planner, ICS | Baseline tests pass; confirm candidate and compare/conflicts |
 | D07 | FAIL | §5.1 funding worksheet | Implement cash flow vs shortfall, no double count, local private values |
 | D08 | FAIL | §5.2/10 checklist and FAQ | Existing flows retained; source review and local annex tests pending |
 | D09 | FAIL | §5.4–6 verified discovery | Review career/community leads; no invented external places |
-| I01 | FAIL | §12 import and contract | Existing staged importer retained; run fixture/candidate/replay and negative cases |
-| Q01 | FAIL | §15 tests | Baseline 116 PASS; candidate full suite/lint/typecheck/build required |
-| Q02 | FAIL | §15 browser | Actual baseline and candidate browser journeys required |
-| Q03 | FAIL | §15 performance | Baseline gzip known; comparable browser/algorithm measurements required |
-| Q04 | FAIL | §15 review preview | Verify project production branch, feature push/READY SHA/PR/rendered preview |
+| I01 | FAIL | §12 import and contract | Fixture/candidate/replay PASS, existing negative cases PASS; graph-edge import and expanded UOC/WP3 contract pending |
+| Q01 | FAIL | §15 tests | Baseline 116 PASS; candidate 133 PASS + lint/typecheck/build. URL syntax passes; live sweep has 2 unresolved 404s. See VERIFICATION-2026-12-29.md |
+| Q02 | FAIL | §15 browser | Safari baseline/candidate, 375x667 inspector, source focus/Escape, List/Map/Calendar observed. Complete keyboard/a11y/error/worksheet journeys pending |
+| Q03 | FAIL | §15 performance | Baseline gzip 334138; candidate 344797. Node p95 measurements recorded; browser and traversable larger-fixture profiling outstanding |
+| Q04 | FAIL | §15 review preview | Correct Git project and production main confirmed live. Feature push/READY SHA/PR/rendered preview pending |
 | E01 | BLOCKED | §16 field test | Existing task pack retained. Recruitment/consent/actual people conditional; zero results invented |
 | E02 | FAIL | §19 handover | Checkpoint and restored pilot handover present; source register/ADR/owner contract pending |
 

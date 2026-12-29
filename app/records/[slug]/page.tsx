@@ -18,6 +18,7 @@ import { AvailabilityBadge } from "@/components/v2/AvailabilityBadge";
 import { Useful } from "@/components/v2/PilotContext";
 import { RecordActions } from "@/components/RecordActions";
 import { StudentNextStep } from "@/components/v2/StudentNextStep";
+import { FundingWorksheet } from "@/components/v2/FundingWorksheet";
 import { allCalendarEntries, availability } from "@/lib/v2/domain";
 import { comparisonId, pilotById } from "@/lib/v2/student-pilot";
 
@@ -25,7 +26,7 @@ import { typeLabels } from "@/lib/labels";
 import type { SampleChat } from "@/lib/v15-data";
 import type { StudentProfile } from "@/lib/record-logic";
 const sampleStudents: StudentProfile[] = [];
-import { getNeighbours, getRelationshipsForEntity } from "@/lib/record-logic";
+import { buildGraphPayload, indexGraph, neighbours as graphNeighbours } from "@/lib/v2/graph";
 import { getRuntimeDataset } from "@/lib/v151/runtime-data";
 
 export async function generateMetadata({
@@ -43,8 +44,10 @@ export async function generateMetadata({
 
 export default async function RecordPage({
   params,
+  searchParams,
 }: {
   params: Promise<{ slug: string }>;
+  searchParams?: Promise<Record<string, string | string[] | undefined>>;
 }) {
   const { slug } = await params;
   const dataset = await getRuntimeDataset();
@@ -67,16 +70,13 @@ export default async function RecordPage({
     .map((record) => ({ id: record.id, label: record.shortTitle ?? record.title }))
     .sort((a, b) => a.label.localeCompare(b.label));
 
-  const relationships = getRelationshipsForEntity(
-    entity.id,
-    dataset.relationships,
-  );
-  const neighbours = getNeighbours(
-    entity.id,
-    dataset.records,
-    dataset.relationships,
-  )
-    .filter((item) => item.type !== "university")
+  const search = await searchParams;
+  const home = typeof search?.home === "string" && universities.some((u)=>u.id===search.home) ? search.home : "";
+  const graph = indexGraph(buildGraphPayload(dataset.records,dataset.relationships,dataset.sources,dataset.storage));
+  const connections = graphNeighbours(graph,entity.id);
+  const relationships = connections.map((c)=>({...c.edge,label:c.label}));
+  const neighbours = connections.map((c)=>recordById.get(c.id))
+    .filter((item): item is NonNullable<typeof item> => Boolean(item && item.type !== "university"))
     .slice(0, 6);
   const sources = [...new Set([entity.sourceId, ...(entity.sourceIds ?? [])])]
     .map((id) => evidenceById.get(id))
@@ -122,7 +122,8 @@ export default async function RecordPage({
       <div className="record-layout">
         <article className="record-content">
           {studentDecision && (
-            <StudentNextStep key={entity.id} record={{ id: entity.id, type: entity.type, officialUrl: entity.officialUrl }} universities={universities} closed={closed} />
+            <><StudentNextStep key={entity.id} record={{ id: entity.id, type: entity.type, officialUrl: entity.officialUrl }} universities={universities} closed={closed} />
+            {entity.type === "bip" && <FundingWorksheet />}</>
           )}
           {dates.length > 0 && (
             <section aria-labelledby="important-dates-heading">
@@ -271,6 +272,7 @@ export default async function RecordPage({
                 `This record makes ${entity.title} visible within the wider INGENIUM network, including its hosts, routes and related opportunities.`}
             </p>
           </section>
+          <p><Link className="button button--secondary" href={`/explore?view=network&node=${entity.id}${home?`&home=${home}`:""}`}>Explore this record’s documented connections</Link></p>
           {relationships.length > 0 && (
             <section>
               <span className="eyebrow">Network evidence</span>
@@ -294,6 +296,7 @@ export default async function RecordPage({
                         <span>{relationship.label}</span>
                         <strong>{other.title}</strong>
                         <small>{relationship.explanation}</small>
+                        <small>{relationship.evidenceStatus} · {relationship.scope} · {relationship.checkedAt??"Calculated from catalogue topics"}</small>
                         <ArrowRight aria-hidden="true" />
                       </Link>
                     )

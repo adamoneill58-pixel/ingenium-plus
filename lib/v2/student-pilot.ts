@@ -12,6 +12,7 @@ export const bipCatalogue = studentCalendar + "short-term-mobility-opportunities
 export const partnershipCall = "https://ingenium-university.eu/ingenium-student-partnerships2/2026-2027-call/";
 export const canvasCourse = "https://ingenium-university.eu/courses/business-model-canvas/";
 export const canvasMtuForm = "https://forms.office.com/pages/responsepage.aspx?id=YeBehAAHKkGQ9RRl-5o58SIYn3DBaBNCkYfe8Xz_JNZUQlY5VVpJNVo1SzBFV0FGVjVLSUtTT1VXUC4u&route=shorturl";
+export const canvasHkaForm = "https://forms.office.com/Pages/ResponsePage.aspx?id=7SYao4ji6EmKlM8jisImYlou6Q7x0zxPkIawcVRzVmhURUVOU1ZEUlpKTVZIODlNUFhTVU83QVFFWi4u";
 export const canvasSignIn = "https://elearn.ingenium-university.eu/enrol/index.php?id=28";
 
 const homeOffices: Record<string, string> = {
@@ -40,11 +41,18 @@ export function studentRoute(record: Pick<Entity, "id" | "type" | "officialUrl">
   const official = record.officialUrl ?? studentCalendar;
   const contact = homeOffices[home];
   if (record.id === businessModelId) {
+    if (home === "university-hka") {
+      return {
+        label: "Open the HKA university sign-in route",
+        href: canvasSignIn,
+        explanation: "The HKA form linked in the announcement now directs learners to Single Sign-On on the Education Platform (checked 29 December 2026). Open the course, choose Log in and Continue with your University Account. Contact the course organiser if access fails; the older announcement still describes a form.",
+      };
+    }
     if (home === "university-mtu") {
       return {
         label: "Open the MTU account request form",
         href: canvasMtuForm,
-        explanation: "MTU students and staff request access. The team emails you when the course account is ready.",
+        explanation: "MTU students and staff request access using the official form. Wait for confirmation that your course account is ready.",
       };
     }
     if (contact) {

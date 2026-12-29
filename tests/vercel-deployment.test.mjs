@@ -67,6 +67,19 @@ test("the Vercel entrypoint preserves restricted and paused routes", async () =>
   assert.equal(response.status, 503);
   assert.match(await response.text(), /Pilot service is unavailable or not configured/);
 });
+test("v2.1 network preserves scoped evidence, public boundaries and stable version", async()=>{
+  const data=await (await request("/api/v2/network")).json();
+  assert.match(data.version,/^release-snapshot:[a-f0-9]+$/);
+  assert.equal(new Set(data.nodes.map((n)=>n.id)).size,data.nodes.length);
+  assert.ok(data.nodes.every((n)=>!["person","student"].includes(n.kind)));
+  const sending=data.relationships.filter((e)=>e.source==="bip-rouen-eu-theory-2027"&&e.type==="sending_partner");
+  assert.deepEqual(sending.map((e)=>e.target).sort(),["university-uda","university-uniovi","university-uoc"]);
+  for(const e of sending){assert.equal(e.evidenceStatus,"verified");assert.ok(e.sourceIds.every((id)=>data.sources.some((s)=>s.id===id)));assert.equal(e.checkedAt,"2026-12-29");assert.match(e.scope,/2027/);assert.ok(e.inverseLabel);}
+  assert.ok(data.audit.quarantined>1000);
+  assert.equal((await (await request("/api/v2/network")).json()).version,data.version);
+  const explore=await(await request("/explore")).text();assert.doesNotMatch(explore,/Adam’s connection degrees|Adam’s network/);assert.match(explore,/separate personal simulation/);
+  const bip=await(await request("/records/theory-and-practice-of-the-european-union")).text();assert.match(bip,/Estimate the cost and payment gap/);assert.match(bip,/An advance changes when confirmed support is paid/);
+});
 
 test("preview renders student tasks, review links, route options and searchable help", async () => {
   const original = process.env.VERCEL_ENV;

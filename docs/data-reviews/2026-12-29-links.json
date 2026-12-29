@@ -1,0 +1,1198 @@
+{
+  "checkedAt": "2026-12-29",
+  "method": "Existing npm run check:links:live; GET, 6 in parallel, 15 second timeouts",
+  "scope": "237 unique public URLs before the HKA form notice source was added. That new form was separately inspected in Safari.",
+  "limitations": "HTTP success is source health only. 401/403 are blocked, not claim verification. No record facts or verification dates were updated by this sweep.",
+  "counts": {
+    "200": 231,
+    "403": 4,
+    "404": 2
+  },
+  "checks": [
+    {
+      "url": "https://ingenium-university.eu/about-us/partners/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/students/ingenium-european-campus/short-term-mobility-opportunities/bips-2026-2027/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/the-ingenium-student-partnerships-2026-call-selects-six-innovative-student-led-projects-across-the-alliance/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/students/ingenium-european-campus/study-programmes/joint-masters-programme-cbpt/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/students/digital-ingenium/digital-student-platforms/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/students/digital-ingenium/virtual-student-registry/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/ingenium-student-partnerships2/ingenium-student-partnerships-2025-call/ingenium-founders-hub/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://elearn.ingenium-university.eu/course/view.php?id=28",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/initiatives/student-sustainability-hub/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/doctoral-ecosystems/joint-doctorate-programmes/joint-doctoral-programme-in-human-centred-artificial-intelligence-foundations-and-applications/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/call-for-ingenium-phd-mobility-and-co-supervision-scholarships-is-now-open/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/iec-faculty/ingenium-pathway-framework/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/ingenium-secures-two-more-years-of-erasmus-funding-for-its-next-phase/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/students/digital-ingenium/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/students-at-the-centre/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/students/ingenium-european-campus/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/students/ingenium-european-campus/short-term-mobility-opportunities/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/students/ingenium-european-campus/student-mobility/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/10-days-of-ingenium-winter-2026/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/10-days-of-ingenium-summer-2026/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/wp-content/uploads/2025/03/D1.3-INGENIUM-alliance-Progress-Report-2.pdf",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/expand-your-studies-with-the-ingenium-course-catalogue-apply-for-the-first-online-courses-of-2026-2027/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/doctoral-ecosystems/joint-doctorate-programmes/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/doctoral-ecosystems/joint-doctorate-programmes/joint-doctoral-programme-in-innovative-strategies-for-wellbeing/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/iec-faculty/ingenium-annual-education-call-2026-2027/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/ingenium-launches-its-2026-call-for-joint-phd-programmes/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/iec-faculty/2025-joint-academic-offers-call-for-proposals/ingenium-micro-credentials-creation/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/wp-content/uploads/2025/03/INGENIUM-student-led-projects-2025.pdf",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/ingenium-student-partnerships2/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/ingenium-staff-academy-call-for-proposals/innovative-teaching/education-lab/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/ingenium-staff-academy-call-for-proposals/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/initiatives/inclusive-university/healthy-campus/a-healthy-campus-toolkit/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/ingenium-staff-academy-brought-together-educators-to-share-innovative-pedagogies-in-crete/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/wp-content/uploads/2026/03/Call-for-INGENIUM-Joint-Research-Group-Cooperation-Call-final.pdf",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/ingenium-becomes-the-first-alliance-to-complete-the-prestigious-institutional-evaluation-of-the-european-university-association/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/ingenium-joint-education-lab-projects-from-the-first-two-calls/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/iec-faculty/2025-joint-academic-offers-call-for-proposals/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/wp-content/uploads/2024/05/INGENIUM-detailed-progress-report-2023.pdf",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/wp-content/uploads/2025/10/Deliverable-5.7-INGENIUM-Micro-Credentials-and-Materials.pdf",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/10-days-of-ingenium-summer-2024/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/event/special-edition-staff-academy-webinar/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/wp-content/uploads/2025/12/D-8.2-Resubmitted-October-2025.pdf",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/application-period-for-ingenium-study-program-master-of-health-care-advanced-practice-nursing-in-acute-care-is-open-until-the-21st-of-jan/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/ingenium-charts-strategic-future-at-landmark-alliance-council-meeting-in-iasi/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/educationlab/wp-content/uploads/2024/08/2024_JointProject_Call.pdf",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/call-for-ingenium-staff-academy-submit-your-proposal-by-march-31st/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/wp-content/uploads/2024/05/Report-on-identified-obstacles-Inter-University-Campus.pdf",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/wp-content/uploads/2025/12/Deliverable-5.5-INGENIUM-Staff-Academy_compressed.pdf",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/10-days-of-ingenium-winter-2025/10-days-of-ingenium-2025-xamk/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/ingenium-call-for-proposals-rouen-selected-projects-annoucement/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/rethinking-assessment-in-higher-education-inclusive-feedback-rich-and-ai-supported-practices/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/wp-content/uploads/2025/07/Deliverable-7.2-Delivered-30-June-2025.pdf",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/initiatives/inclusive-university/healthy-campus/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/event/webinar-invisible-challenges-ingenium-inclusion-month/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/wp-content/uploads/2025/12/Deliverable-5.4-INGENIUM-Staff-Academy_compressed.pdf",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://www.h-ka.de/en/ingenium/news/details-page-news-ingenium/artikel/introducing-ilanet-the-ingenium-language-network",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://mu-sofia.bg/en/the-cornerstone-ingenium-foreign-language-course-for-academic-and-administrative-staff-ended-with-certificates",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://international.tuiasi.ro/tuiasi-students-continue-ingenium-collaboration-in-cork-with-the-dental-ergonomic-plate-project",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://www.tuiasi.ro/news/ingenium-ed-the-ingenium-alliance-is-preparing-the-new-generation-of-joint-european-study-programmes/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-web2.admin.uoc.gr/ingenium-main-site/announcement-of-the-results-of-the-first-call-for-ingenium",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://www.unich.it/avvisi/concorso-di-idee-ingenium-disegna-i-nuovi-gadget-e-il-logo-erasmus-uda",
+      "status": 403,
+      "result": "OK"
+    },
+    {
+      "url": "https://www.xamk.fi/en/ingenium-secures-two-more-years-of-erasmus-funding-for-its-next-phase",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://next.xamk.fi/uutta-luomassa/ingenium-healthy-campus-guidelines-are-calling-for-a-whole-campus-approach-to-promote-wellbeing",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://international.tuiasi.ro/ingenium-call-best-new-media-education",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://sword.mtu.ie/ingenium_dissemination/1/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/15-joint-education-lab-projects-were-selected-from-the-latest-call/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/14-innovative-teaching-and-learning-methodologies-developed-in-ingenium-join-the-webinars-to-learn-more/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/ingenium-linguistic-tandems-staff-edition/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://www.h-ka.de/ingenium-news/detailseite-news-ingenium/artikel/bewerbungsaufruf-fuer-kurzaufenthalte-an-ingenium-partnerhochschulen",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://www.uniovi.es/actualidad/noticias/-/asset_publisher/Ru0cAJNPrm1m/content/id/15214217",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/students/ingenium-european-campus/pathway-programmes/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://www.xamk.fi/en/ingenium-secures-two-more-years-of-erasmus-funding-for-its-next-phase/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://www.lingue.unich.it/avvisi/pathway-ingenium-laurea-magistrale-lingue-letterature-e-culture-moderne-lm-37-aa-2026-2027",
+      "status": 404,
+      "result": "FAIL"
+    },
+    {
+      "url": "https://www.unich.it/didattica/lauree-triennali-e-ciclo-unico/scienze-dellhabitat-sostenibile",
+      "status": 403,
+      "result": "OK"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101071321/reporting",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://connect.unich.it/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/the-first-ingenium-shared-module-digital-wellbeing-a-milestone-for-the-alliance/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/ingenium-launches-its-first-joint-micro-credential/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/ingenium-ambassadors-call-2026-2027/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://www.tuiasi.ro/news/gheorghe-asachi-technical-university-of-iasi-involved-in-eco-genium-a-new-european-project-for-innovation-and-entrepreneurship-within-the-ingenium-alliance/?lang=en",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://international.tuiasi.ro/greengenium-a-week-of-sustainability-and-collaboration-at-tuiasi-within-the-ingenium-student-partnerships/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://www.univ-rouen.fr/actualites/belle-reussite-pour-les-appels-a-projet-de-lalliance-ingenium/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://mu-sofia.bg/pokana-za-studenti-uchastie-v-the-final-ingenium-student-conferenc/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/start-a-taste-of-ingenium-cultures-and-languages-courses/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/rethinking-inclusive-assessment-in-higher-education-assessment-as-learning-in-the-age-of-ai/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/play-learn-connect-join-the-ingenium-chess-club/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/ingenium-meets-in-rouen-to-plan-a-more-durable-phase-of-european-university-cooperation/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/about-us/governance/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://etti.tuiasi.ro/2026/09/17/ingenium-pathway-un-parcurs-international-pentru-studentii-masterului-it4t/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://etti.tuiasi.ro/2026/09/16/ingenium-pathway-un-parcurs-international-pentru-studentii-masterului-aecs/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/wp-content/uploads/2025/01/D2.2-QA-Policy.pdf",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/wp-content/uploads/2024/12/Deliverable_3.3_Final_v1.7.pdf",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/wp-content/uploads/2026/04/Deliverable_3.4_Open-Data-Open-Science-Repository-v.1.pdf",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/wp-content/uploads/2026/07/Deliverable_3.5_Open-Data-Open-Science-Repository-v.3.pdf",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/wp-content/uploads/2025/12/D-4.1-Resubmitted-October-2025_compressed.pdf",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/wp-content/uploads/2024/06/D5.1-Report-on-INGENIUM-Innovation-Strategy.pdf",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/wp-content/uploads/2025/12/Deliverable-5.3-INGENIUM-Staff-Academy.pdf",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/wp-content/uploads/2025/12/D-6.1-Resubmitted-October-2025.pdf",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/wp-content/uploads/2026/08/Deliverable-7.1-final.pdf",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/wp-content/uploads/2026/08/deliverable-7.1-INGENIUM-sustainable-travel-instructions.pdf",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/wp-content/uploads/2026/08/deliverable-7.1-event-sustainability-checklist.pdf",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/wp-content/uploads/2026/08/Guidelines-for-Reducing-Digital-Carbon-Footprint-INGENIUM.pdf",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/wp-content/uploads/2025/12/D8.4-Resubmitted-November-2025.pdf",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/wp-content/uploads/2024/06/D9.1-INGENIUM-Action-Plan-for-Equity-and-Inclusion.pdf",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/wp-content/uploads/2025/12/D9.2-Resubmitted-November-2025_compressed.pdf",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/wp-content/uploads/2024/06/INGENIUM-Policy-on-Multilingualism-and-Intercultural-Understanding.pdf",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/wp-content/uploads/2024/06/D9.4_INGENIUM-for-a-Healthy-Campus.pdf",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/wp-content/uploads/2025/12/D10.1-Submitted-November-2025_compressed.pdf",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/wp-content/uploads/2025/12/D10.2-INGENIUM-Dissemination-and-Exploitation-Strategy-Revised-October-2025_compressed_compressed.pdf",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://mu-sofia.bg/lingvistichna-tandemna-programa-po-proekt-ingenium/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://mu-sofia.bg/lingvistichen-tandem-izdanie-za-personala/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://mu-sofia.bg/pokana-za-savmestni-proekt-na-izsledovatelski-grupi-v-ramkite-na-ingenium/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://mu-sofia.bg/kursat-upravlenie-na-inovaciite-i-predpriemachestvo-na-ingenium-veche-e-otvoren-za-registracia/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://www.uoc.gr/en/futureproof-project-ingenium-students-put-sustainability-into-action-at-the-university-of-crete/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://www.uoc.gr/en/14-innovative-teaching-and-learning-methodologies-developed-in-ingenium-join-the-webinars-to-learn-more/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://www.xamk.fi/en/study-skills-development-bip-by-ingenium-visited-savonlinna-for-a-week/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://www.unich.it/notizie/pathway-ingenium-percorso-accademico-internazionale-gli-studenti-di-lingue-lm37",
+      "status": 403,
+      "result": "OK"
+    },
+    {
+      "url": "https://www.mtu.ie/news/2026/innovation-challenge-2026/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://www.uniovi.es/actualidad/noticias/-/asset_publisher/Ru0cAJNPrm1m/content/la-alianza-europea-ingenium-pondr%25C3%25A1-en-marcha-el-pr%25C3%25B3ximo-curso-acad%C3%A9mico-su-primer-m%C3%A1ster-oficial",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/from-up2green-to-up2learn-a-green-chemistry-learning-lab-for-research-based-education/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/evidence-based-practice-and-implementation-in-acute-care-nursing-2/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/using-wellbeing-skills-to-promote-studying-ability/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/health-promotion-strategies-for-health-professionals-2/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/micro-credential-learning-design/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/education-for-sustainable-development-esd-for-university-staff/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/digital-accessibility/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/gender-scape-a-serious-game-about-gender-equality/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/science-meets-industry-driving-innovation-through-industry-challenges/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/science-meets-industry-ethical-ai-development/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/science-meets-industry-creative-convergence-innovating-industries-together/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/intercultural-team-based-learning/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/crystallization-kinetics-and-mechanical-properties-of-phb-plasticized-by-commercial-and-cardanol-derivatives/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/coil-collaboration-to-promote-technical-language-and-intercultural-competence-technical-english-c1-english-across-the-disciplines/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/international-communication/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/how-to-become-a-disability-ambassador/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/introduction-to-polymer-characterization/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/differential-holistic-and-integrative-approach-to-patient-care/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/sustainability-course-material-for-teaching/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/a-taste-of-german-culture-and-language/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/a-taste-of-romanian-language-and-culture/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/a-taste-of-italian-culture-and-language/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/a-taste-of-finnish-culture-and-language/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/a-taste-of-spanish-culture-language/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/a-taste-of-french-culture-and-language/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/%ce%b1-taste-of-greek-culture-and-language/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/iec-faculty/ingenium-annual-education-call-2026-2027/course-catalogue-contributions-2/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/students/ingenium-european-campus/ingenium-ambassadors-call-2026-2027/",
+      "status": 404,
+      "result": "FAIL"
+    },
+    {
+      "url": "https://ingenium-university.eu/applications-open-for-the-ingenium-student-conference-in-oviedo/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/ingenium-linguistic-tandems-student-edition/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/research-and-development-in-acute-care-nursing-2/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/advanced-practice-nursing-and-professional-development-in-acute-care-nursing-2/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/innovation-management-and-entrepreneurship/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/a-taste-of-swedish-culture-and-language/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/climate-adapted-urban-infrastructure/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/business-model-canvas/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/staff-academy/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/towards-ingenium-micro-credentials-framework/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/early-childhood-education-and-care-ecec-in-finland/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/bip-academic-communication/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/bip-exploring-ethical-effective-and-efficient-uses-of-ai-to-support-health-and-social-sciences-researchers/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/a-taste-of-gaelic-culture-and-language/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/use-of-simulation-in-ensuring-clinical-acute-care-competence-2/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/climate-change-and-environmental-toxicology-implications-for-human-health/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/explore-new-learning-opportunities-four-ingenium-microcredentials-open-for-pre-registration-in-november/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/unmanned-aerial-systems-uas-and-applications-from-flight-fundamentals-to-data-intelligence/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/school-community-group-and-peer-relationships-best-practices/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/intercultural-communication/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/ecological-sustainable-development-environmental-perspectives-human-impact-and-sustainable-transitions/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/social-sustainable-development-social-justice-inclusion-norms-and-intercultural-collaboration/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/sustainable-and-resilient-entrepreneurship-economic-sustainability-entrepreneurship-resilience-and-business-related-sustainability-challenges/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/event/clarity-ai-critical-learning-in-the-technology-age-of-ai/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/event/bip-academic-communication/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/event/ingenium-inclusion-bip/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/event/bip-exploring-ethical-effective-and-efficient-uses-of-ai-to-support-health-and-social-sciences-researchers/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/event/bip-international-project-challenge-ipc-an-integrated-cross-sector-and-international-collaborative-initiative/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/event/medchem-bip-exploring-medicinal-chemistry-a-hands-on-journey-for-future-scientists/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/event/bip-multidisciplinary-approaches-to-digital-competence-and-innovation-in-health-care/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/event/bip-nature-based-wellbeing-experience/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/event/bip-non-technical-skills-for-accountants/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/event/school-community-development-and-youth-work-approaches/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/event/bip-sustainable-cosmetics-entrepreneurship/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/event/bip-sustainable-development-and-corporate-responsibility/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/event/bip-seismicx-engineering-structures-for-the-real-world/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/ingenium-student-partnerships2/2026-2027-call/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/students/ingenium-european-campus/ingenium-local-student-events/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/ingenium-stories-on-screen-community-days-initiative/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/ingenium-community-days-2026-strengthening-our-shared-sense-of-belonging/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/event/online-matchmaking-student-partnerships-2026-2027/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/event/how-to-grow-an-inclusive-mind/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/event/mobility-experience-student-panel/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/event/webinar-on-ingenium-healthy-campus-research-alliance/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/event/webinar-on-intersectionality/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/ingeniums-first-20-ambassadors-are-here/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/50-students-selected-for-the-first-ingenium-student-conference/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/announcement-of-the-results-of-the-ingenium-phd-mobility-and-co-supervision-scholarships-call/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/ingeniums-cbpt-joint-masters-set-to-receive-the-joint-european-degree-label/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/the-business-model-canvas-course-is-now-live-learn-how-to-design-smarter-business-models-with-ingenium/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/ingenium-receives-31-fast-track-proposals-as-the-annual-education-call-26-27-continues/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/from-the-ingenium-alliance-commitment-to-a-local-edi-charter-in-the-university-of-rouen-normandy/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/ingenium-sustainability-week-a-call-for-action/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/early-childhood-education-and-care-ecec-in-finland-2/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/basics-of-media-education-2/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/using-wellbeing-skills-to-promote-studying-ability-2/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/nature-based-social-care/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://www.univ-rouen.fr/actualites/label-europeen-de-diplome-conjoint-pour-le-master-cbpt-dingenium/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://www.uoc.gr/en/new-learning-opportunities-ingenium-microcredentials-now-open-for-pre-registration/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://www.uoc.gr/en/ingenium-stories-on-screen-share-your-story-of-international-mobility/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://www.tuiasi.ro/evenimente/universitatea-tehnica-gheorghe-asachi-din-iasi-va-invita-la-seria-de-evenimente-ingenium-community-days-2026-organizate-online-si-onsite-in-perioada-3-20-noiembrie/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://mu-sofia.bg/dni-na-obsnostta-ingenium/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://mu-sofia.bg/studentski-panel-opit-ot-mobilnostta/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/event/online-intercultural-workshop-on-stereotypes/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/events/month/2026-11/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/event/the-future-of-student-engagement-in-ingenium-ideas-from-the-ingenium-student-conference/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://campus.tuiasi.ro/04/11/2026/ingenium-chess-tournament-concurs-online-de-sah-intre-10-universitati-din-europa-editia-a-ii-a/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/courses/a-taste-of-bulgarian-culture-and-language/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/ingeniums-first-academic-assembly-the-community-takes-a-seat-at-the-table/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/event/theory-and-practice-of-the-european-union/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/event/bip-focus-fostering-optimal-competencies-for-university-study/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/event/bip-back-to-the-futures-young-perspectives-on-society-media-and-change-in-europe/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/event/bip-marine-electrical-systems-through-engine-room-simulation/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://www.mymtu.ie/news/2026/ingenium-bip/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://www.uniovi.es/en/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://mu-sofia.bg/en/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://www.uoc.gr/en/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://www.h-ka.de/en/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://www.xamk.fi/en/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://en.unich.it/",
+      "status": 403,
+      "result": "OK"
+    },
+    {
+      "url": "https://www.his.se/en/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://www.mtu.ie/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://www.univ-rouen.fr/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://www.tuiasi.ro/?lang=en",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://www.xamk.fi/en/degree-programmes/advanced-practice-nursing-in-acute-care/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://elearn.ingenium-university.eu/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://ingenium-university.eu/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://opendata.ingenium-university.eu/",
+      "status": 200,
+      "result": "OK"
+    },
+    {
+      "url": "https://www.tuiasi.ro/news/ingenium-ed-the-ingenium-alliance-is-preparing-the-new-generation-of-joint-european-study-programmes/?lang=en",
+      "status": 200,
+      "result": "OK"
+    }
+  ]
+}

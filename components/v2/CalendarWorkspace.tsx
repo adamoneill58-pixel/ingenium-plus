@@ -16,6 +16,7 @@ import {
 } from "@/lib/v2/domain";
 import type { Entity } from "@/lib/data";
 import { usePilotEvent } from "./PilotContext";
+import { readGraphQuery, writeGraphQuery, type GraphQuery } from "@/lib/v2/graph";
 export function CalendarWorkspace({
   entries,
   samples,
@@ -36,6 +37,7 @@ export function CalendarWorkspace({
   const [filters, setFilters] = useState<DiscoveryFilters>({});
   const [selected, setSelected] = useState("");
   const [discoveryView, setDiscoveryView] = useState("");
+  const [graphQuery,setGraphQuery]=useState<GraphQuery>({});
   const [ready, setReady] = useState(false);
   const host = filters.university ?? "";
   const query = filters.query ?? "";
@@ -54,18 +56,19 @@ export function CalendarWorkspace({
     () => new Set(discover(records, filters).map((r) => r.id)),
     [records, filters],
   );
-  const stateQuery = new URLSearchParams({
+  const stateQuery = writeGraphQuery(new URLSearchParams({
     ...Object.fromEntries(
       Object.entries(filters).filter(([, v]) => Boolean(v)),
     ),
     ...(selected ? { node: selected } : {}),
     ...(discoveryView ? { view: discoveryView } : {}),
-  }).toString();
+  }),{...graphQuery,focus:selected}).toString();
   useEffect(() => {
     const restore = () => {
       const p = new URLSearchParams(location.search);
       const f: DiscoveryFilters = {};
       for (const k of [
+        "home",
         "query",
         "type",
         "university",
@@ -79,6 +82,7 @@ export function CalendarWorkspace({
       ] as const)
         if (p.has(k)) f[k] = p.get(k) ?? "";
       setFilters(f);
+      setGraphQuery(readGraphQuery(p));
       setSelected(p.get("node") ?? "");
       const view = p.get("view");
       setDiscoveryView(view === "list" || view === "network" || view === "map" ? view : "");
@@ -372,7 +376,7 @@ export function CalendarWorkspace({
                 )}
                 <div className="selection-actions">
                   {record && (
-                    <Link href={`/records/${record.slug}`}>
+                    <Link href={`/records/${record.slug}${filters.home?`?home=${encodeURIComponent(filters.home)}`:""}`}>
                       View opportunity & source ↗
                     </Link>
                   )}

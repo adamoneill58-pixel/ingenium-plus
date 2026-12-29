@@ -1,18 +1,11 @@
 import { getRuntimeDataset } from "@/lib/v151/runtime-data";
+import { buildGraphPayload } from "@/lib/v2/graph";
+import { createHash } from "node:crypto";
 export async function GET() {
   const d = await getRuntimeDataset();
+  const version = `${d.storage}:${createHash("sha256").update(JSON.stringify([d.records,d.relationships,d.sources])).digest("hex").slice(0,16)}`;
   return Response.json(
-    {
-      relationships: d.relationships.map(
-        ({ id, source, target, label, explanation }) => ({
-          id,
-          source,
-          target,
-          label,
-          explanation,
-        }),
-      ),
-    },
+    buildGraphPayload(d.records, d.relationships, d.sources, version),
     {
       headers: {
         "cache-control":

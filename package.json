@@ -20,7 +20,7 @@
     "db:generate": "drizzle-kit generate",
     "db:seed:generate": "node scripts/generate-v151-seed.mjs",
     "recommendations:evaluate": "node scripts/evaluate-recommendations.mjs",
-    "test:v2": "node --test tests/v2-pilot.test.mjs tests/v2-connected-campus.test.mjs",
+    "test:v2": "node --test tests/v2-pilot.test.mjs tests/v2-connected-campus.test.mjs tests/v21-graph.test.mjs",
     "data:import": "node scripts/import-dataset.mjs",
     "cloud:configure": "node scripts/configure-cloud.mjs",
     "build:node": "INGENIUM_HOSTING_TARGET=vercel PUBLIC_CATALOGUE_MODE=release-snapshot NITRO_PRESET=node-server vite build --config vite.vercel.config.ts",

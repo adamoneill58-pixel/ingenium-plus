@@ -12,9 +12,11 @@ import { simulationHref } from "@/lib/v2/campus-simulation";
 export function OpportunityCard({
   record,
   onSelect,
+  home,
 }: {
   record: Entity;
   onSelect?: (id: string) => void;
+  home?: string;
 }) {
   const rev = useSyncExternalStore(
     (cb) => {
@@ -30,7 +32,7 @@ export function OpportunityCard({
   );
   const a = availability(record);
   const synthetic=record.dataClassification==="sample";
-  const href=synthetic?simulationHref(record):`/records/${record.slug}`;
+  const href=synthetic?simulationHref(record):`/records/${record.slug}${home?`?home=${encodeURIComponent(home)}`:""}`;
   const send = usePilotEvent();
   function toggle() {
     const ids = new Set(memoryRead<string[]>("ingenium-plus-v15-saved", []));

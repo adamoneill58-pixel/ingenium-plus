@@ -133,6 +133,8 @@ export function calendarEntries(records: Entity[]): CalendarEntry[] {
   });
 }
 export interface DiscoveryFilters {
+  /** Sending/home context, deliberately distinct from the host/association filter. */
+  home?: string;
   query?: string;
   type?: string;
   university?: string;
