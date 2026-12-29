@@ -11,6 +11,7 @@ import Link from "next/link";
 import { Search, List, Network, Map, ArrowUpRight, X } from "lucide-react";
 import type { Entity } from "@/lib/data";
 import { discover, availability, type DiscoveryFilters } from "@/lib/v2/domain";
+import { readGraphQuery, writeGraphQuery, type GraphQuery } from "@/lib/v2/graph";
 import { typeLabels } from "@/lib/labels";
 import { OpportunityCard } from "./OpportunityCard";
 import { usePilotEvent } from "./PilotContext";
@@ -22,6 +23,7 @@ const CampusMap = lazy(() => import("./CampusMap"));
 type View = "list" | "network" | "map";
 const EMPTY_FILTERS: DiscoveryFilters = {};
 const keys = [
+  "home",
   "query",
   "type",
   "university",
@@ -36,19 +38,22 @@ const keys = [
 export function CampusWorkspace({
   records,
   initialFilters = EMPTY_FILTERS,
-  publicEntry = false,
+  publicEntry: forcePublic = false,
 }: {
   records: Entity[];
   initialFilters?: DiscoveryFilters;
   publicEntry?: boolean;
 }) {
   const [filters, setFilters] = useState<DiscoveryFilters>(initialFilters);
-  const [view, setView] = useState<View>("map");
+  const [view, setView] = useState<View>("network");
+  const [simulate, setSimulate] = useState(false);
+  const publicEntry = forcePublic || !simulate;
+  const [graphQuery, setGraphQuery] = useState<GraphQuery>({depth:1,lens:"all"});
   const [selected, setSelected] = useState("");
   const [ready, setReady] = useState(false);
   const [limit, setLimit] = useState(12);
   const [degree,setDegree]=useState("all");
-  const [showPeople,setShowPeople]=useState(!publicEntry);
+  const [showPeople,setShowPeople]=useState(false);
   const {state,persona,personal}=useSimulation();
   const allRecords=useMemo(()=>publicEntry?records:[...records,...simulationEntities(state.mode).filter((record)=>showPeople||record.type!=="person")],[records,state.mode,showPeople,publicEntry]);
   const send = usePilotEvent();
@@ -67,33 +72,36 @@ export function CampusWorkspace({
             ? "network"
             : p.get("layout") === "list"
               ? "list"
-              : "map",
+              : "network",
       );
-      setSelected(p.get("node") ?? "");
+      const graph = readGraphQuery(p);
+      setGraphQuery(graph);
+      setSelected(graph.focus ?? "");
+      setSimulate(!forcePublic && p.get("simulation") === "on");
       const d=p.get("degree");setDegree(d&&["1","2","3+"].includes(d)?d:"all");
-      setShowPeople(!publicEntry&&p.get("people")!=="hide");
+      setShowPeople(!forcePublic&&p.get("simulation")==="on"&&p.get("people")!=="hide");
       setReady(true);
     };
     queueMicrotask(restore);
     window.addEventListener("popstate", restore);
     return () => window.removeEventListener("popstate", restore);
-  }, [initialFilters, publicEntry]);
+  }, [initialFilters, forcePublic]);
   useEffect(() => {
     if (!ready) return;
-    const p = new URLSearchParams(location.search);
-    for(const key of [...keys,"q","view","node","layout","degree","people"])p.delete(key);
+    const p = writeGraphQuery(new URLSearchParams(location.search), {...graphQuery,focus:selected});
+    for(const key of [...keys,"q","view","node","layout","degree","people","simulation","mode"])p.delete(key);
     for (const k of keys) if (filters[k]) p.set(k, filters[k]!);
-    if (view !== "map") p.set("view", view);
+    p.set("view", view);
     if (selected) p.set("node", selected);
     if(degree!=="all")p.set("degree",degree);
     if(!showPeople)p.set("people","hide");
-    p.set("mode",state.mode);
+    if (!publicEntry) { p.set("simulation","on"); p.set("mode",state.mode); }
     history.replaceState(
       null,
       "",
       `${location.pathname}${p.size ? `?${p}` : ""}`,
     );
-  }, [filters, view, selected, ready,degree,showPeople,state.mode]);
+  }, [filters, view, selected, ready,degree,showPeople,state.mode,graphQuery,publicEntry]);
   const universities = useMemo(
     () => records.filter((r) => r.type === "university"),
     [records],
@@ -108,7 +116,16 @@ export function CampusWorkspace({
     [universities, results],
   );
   const current = allRecords.find((r) => r.id === selected);
-  const select = useCallback((id: string) => setSelected(id), []);
+  const select = useCallback((id: string) => {
+    const p = new URLSearchParams(location.search); if(id)p.set("node",id);else p.delete("node");
+    history.pushState(null,"",`${location.pathname}?${p}`);
+    setSelected(id);
+  }, []);
+  const updateGraph = useCallback((query: GraphQuery) => {
+    const p=writeGraphQuery(new URLSearchParams(location.search),query);
+    history.pushState(null,"",`${location.pathname}?${p}`);
+    setGraphQuery(query);setSelected(query.focus??"");
+  }, []);
   const change = (key: keyof DiscoveryFilters, value: string) => {
     setFilters((f) => ({ ...f, [key]: value }));
     setLimit(12);
@@ -133,6 +150,7 @@ export function CampusWorkspace({
   }, [filters.query, results.length, ready, send]);
   return (
     <div className="discovery-workspace">
+      {!forcePublic && <label className="public-simulation-toggle"><input type="checkbox" checked={simulate} onChange={(e)=>{setSimulate(e.target.checked);setShowPeople(e.target.checked);setSelected("");setDegree("all");}}/> Explore the separate personal simulation (fictional people and participation)</label>}
       {!publicEntry&&<>
       <div className="connection-controls"><div><span className="sim-avatar sim-avatar--small">{persona.initials}</span><div><strong>{persona.firstName}’s connection degrees</strong><small>{state.mode==="student"?persona.course:"Teaching, work packages & research"} · participation and connections are simulated</small></div></div><label>Connection degree<select value={degree} onChange={(event)=>{setDegree(event.target.value);setSelected("");setLimit(12);}}><option value="all">All · closest connections first</option><option value="1">1st · joined activities & connected people</option><option value="2">2nd · course / degree / work related</option><option value="3+">3rd+ · through contacts & wider alliance</option></select></label><label className="connection-people-toggle"><input type="checkbox" checked={showPeople} onChange={(event)=>setShowPeople(event.target.checked)}/> Include demo people</label></div>
       <div className="connection-key"><span className="degree-badge degree-badge--1">1st · Joined / connected</span><span className="degree-badge degree-badge--2">2nd · Degree / work relevance</span><span className="degree-badge degree-badge--3">3rd · Through your network</span><span className="degree-badge degree-badge--4">4th+ · Wider alliance</span></div>
@@ -151,8 +169,9 @@ export function CampusWorkspace({
         <span className="search-count">{results.length} {results.length === 1 ? "result" : "results"}</span>
       </form>
       <div className="discovery-filters">
+        <label>Home campus<select value={filters.home??""} onChange={(e)=>change("home",e.target.value)}><option value="">Choose your home campus</option>{universities.map((u)=><option key={u.id} value={u.id}>{u.shortTitle??u.title}</option>)}</select></label>
         <label>
-          University
+          Host / associated campus
           <select
             value={filters.university ?? ""}
             onChange={(e) => change("university", e.target.value)}
@@ -301,7 +320,7 @@ export function CampusWorkspace({
             </button>
           ))}
           <Link
-            href={`/calendar?${new URLSearchParams({ ...Object.fromEntries(Object.entries(filters).filter(([, v]) => Boolean(v))), ...(selected ? { node: selected } : {}) })}`}
+            href={`/calendar?${writeGraphQuery(new URLSearchParams({ ...Object.fromEntries(Object.entries(filters).filter(([, v]) => Boolean(v))), view }),{...graphQuery,focus:selected})}`}
           >
             Calendar ↗
           </Link>
@@ -328,7 +347,11 @@ export function CampusWorkspace({
         {view === "network" ? (
           <NetworkCanvas
             publicEntry={publicEntry}
-            records={networkRecords}
+            records={publicEntry ? results : networkRecords}
+            catalogueRecords={records}
+            query={{...graphQuery,focus:selected}}
+            onQuery={updateGraph}
+            home={filters.home??""}
             selected={selected}
             onSelect={select}
           />
@@ -336,6 +359,7 @@ export function CampusWorkspace({
           <CampusMap
             publicEntry={publicEntry}
             universities={universities}
+            home={filters.home}
             records={results}
             selected={selected}
             onSelect={select}
@@ -345,7 +369,7 @@ export function CampusWorkspace({
           />
         ) : null}
       </Suspense>
-      {current && view !== "map" && (
+      {current && view === "list" && (
         <section className="selected-record" aria-labelledby="selected-title">
           <button
             className="close-selection"
@@ -367,10 +391,10 @@ export function CampusWorkspace({
             >
               See connections
             </button>
-            <Link className="text-link" href={current.dataClassification==="sample"?simulationHref(current):`/records/${current.slug}`}>
+            <Link className="text-link" href={current.dataClassification==="sample"?simulationHref(current):`/records/${current.slug}?home=${filters.home??""}`}>
               {current.type==="person"?"Open demo profile":"Read evidence & next steps"} <ArrowUpRight size={16} />
             </Link>
-            {simSpaces.filter((space)=>space.mode===state.mode&&spaceEntityId(space)===current.id).map((space)=><Link key={space.id} className="sim-primary" href={`/campus/${space.id}?mode=${state.mode}`}>Open demo workspace →</Link>)}
+            {!publicEntry && simSpaces.filter((space)=>space.mode===state.mode&&spaceEntityId(space)===current.id).map((space)=><Link key={space.id} className="sim-primary" href={`/campus/${space.id}?mode=${state.mode}`}>Open demo workspace →</Link>)}
           </div>
         </section>
       )}
@@ -379,7 +403,7 @@ export function CampusWorkspace({
           <>
             <div className="opportunity-grid">
               {results.slice(0, limit).map((r) => (
-                <div key={r.id} className="ranked-opportunity">{!publicEntry&&<span className={`degree-badge degree-badge--${connectionInfo(r,state.mode,personal).degree}`} title={connectionInfo(r,state.mode,personal).reason}>{connectionInfo(r,state.mode,personal).label}</span>}<OpportunityCard record={r} onSelect={select} /></div>
+                <div key={r.id} className="ranked-opportunity">{!publicEntry&&<span className={`degree-badge degree-badge--${connectionInfo(r,state.mode,personal).degree}`} title={connectionInfo(r,state.mode,personal).reason}>{connectionInfo(r,state.mode,personal).label}</span>}<OpportunityCard record={r} onSelect={select} home={filters.home} /></div>
               ))}
             </div>
             {limit < results.length && (

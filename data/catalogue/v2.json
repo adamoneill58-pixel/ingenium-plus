@@ -514,6 +514,9 @@
         "review-20261106-cf09e3992236",
         "bips-2627",
         "review-20261224-bip-index"
+      ],
+      "conflictingFields": [
+        "credits"
       ]
     },
     {
@@ -2501,21 +2504,24 @@
       "actionLabel": "Find your university’s registration route",
       "officialUrl": "https://ingenium-university.eu/courses/business-model-canvas/",
       "sourceId": "review-20261224-business-model-canvas",
-      "lastVerified": "2026-12-24",
+      "lastVerified": "2026-12-29",
       "confidence": "High",
       "featured": true,
       "dataClassification": "verified",
       "ects": 0,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-29",
       "sourceIds": [
         "review-20261224-business-model-canvas",
         "review-20261106-ea84022d44ac",
         "review-20261106-2c4a9a2f3f07",
         "bmc-live",
-        "review-20261106-120a71c0394c"
+        "review-20261106-120a71c0394c",
+        "review-20261229-bmc",
+        "review-20261229-bmc-announcement",
+        "review-20261229-bmc-hka-form"
       ],
       "availabilityStatus": "open",
-      "fullDescription": "MTU students and staff request access using the form on the official page. Other partner university students and staff use the linked course page and sign in with their institution. This resource awards a digital badge on completion."
+      "fullDescription": "MTU learners request an account using the linked form. The HKA form now displays a notice directing learners to Single Sign-On on the INGENIUM Education Platform, observed 29 December 2026. Other partners follow the institutional sign-in instructions. The announcement still describes both MTU and HKA forms; its HKA route is stale. Contact the course organiser if access fails. A digital badge is offered on completion; home-degree recognition is separate."
     },
     {
       "id": "initiative-innovation-challenge",
@@ -8345,7 +8351,10 @@
           "note": "The Alliance closes the round. The detailed call still publishes two dates for the final application."
         }
       ],
-      "dateLabel": "Implementation window: 1 January–15 July 2027"
+      "dateLabel": "Implementation window: 1 January–15 July 2027",
+      "conflictingFields": [
+        "deadline"
+      ]
     },
     {
       "id": "course-irish-culture-language",
@@ -9601,7 +9610,9 @@
       "sourceId": "review-20261224-theory-and-practice-of-the-european-union",
       "sourceIds": [
         "review-20261224-theory-and-practice-of-the-european-union",
-        "review-20261224-bip-index"
+        "review-20261224-bip-index",
+        "review-20261224-mtu-bip-guidance",
+        "review-20261224-student-calendar-offices"
       ],
       "officialUrl": "https://ingenium-university.eu/event/theory-and-practice-of-the-european-union/",
       "universityIds": [
@@ -9620,7 +9631,7 @@
         "Law"
       ],
       "academicLevel": "Bachelor / Master",
-      "eligibility": "Check programme prerequisites and the nomination route with your home university.",
+      "eligibility": "The host lists Bachelor’s and Master’s students and names Oviedo, Crete and Ud’A as sending partners. Confirm local eligibility, nomination and deadline with your home university.",
       "deliveryMode": "Blended",
       "mobilityType": "Short-term physical mobility plus virtual learning",
       "language": "English",
@@ -11642,64 +11653,134 @@
       "id": "rel-initiative-bmc-university-uniovi",
       "source": "initiative-bmc",
       "target": "university-uniovi",
-      "type": "connected_to",
-      "label": "Connected to",
-      "explanation": "INGENIUM Business Model Canvas Resource involves or is connected to University of Oviedo.",
-      "dataClassification": "verified"
+      "type": "eligible_home",
+      "label": "Published home-campus access",
+      "explanation": "The official course welcomes students and staff from INGENIUM partner universities. Registration is required; access is not enrolment.",
+      "dataClassification": "verified",
+      "evidenceStatus": "verified",
+      "sourceIds": [
+        "review-20261229-bmc",
+        "review-20261229-bmc-announcement"
+      ],
+      "checkedAt": "2026-12-29",
+      "scope": "Business Model Canvas public course access, reviewed December 2026",
+      "assertion": "Students and staff at this INGENIUM partner may request or register for BMC access; home-specific account instructions apply.",
+      "validUntil": "2027-01-29",
+      "owner": "Entrepreneurial INGENIUM / course organiser"
     },
     {
       "id": "rel-initiative-bmc-university-mus",
       "source": "initiative-bmc",
       "target": "university-mus",
-      "type": "connected_to",
-      "label": "Connected to",
-      "explanation": "INGENIUM Business Model Canvas Resource involves or is connected to Medical University Sofia.",
-      "dataClassification": "verified"
+      "type": "eligible_home",
+      "label": "Published home-campus access",
+      "explanation": "The official course welcomes students and staff from INGENIUM partner universities. Registration is required; access is not enrolment.",
+      "dataClassification": "verified",
+      "evidenceStatus": "verified",
+      "sourceIds": [
+        "review-20261229-bmc",
+        "review-20261229-bmc-announcement"
+      ],
+      "checkedAt": "2026-12-29",
+      "scope": "Business Model Canvas public course access, reviewed December 2026",
+      "assertion": "Students and staff at this INGENIUM partner may request or register for BMC access; home-specific account instructions apply.",
+      "validUntil": "2027-01-29",
+      "owner": "Entrepreneurial INGENIUM / course organiser"
     },
     {
       "id": "rel-initiative-bmc-university-uoc",
       "source": "initiative-bmc",
       "target": "university-uoc",
-      "type": "connected_to",
-      "label": "Connected to",
-      "explanation": "INGENIUM Business Model Canvas Resource involves or is connected to University of Crete.",
-      "dataClassification": "verified"
+      "type": "eligible_home",
+      "label": "Published home-campus access",
+      "explanation": "The official course welcomes students and staff from INGENIUM partner universities. Registration is required; access is not enrolment.",
+      "dataClassification": "verified",
+      "evidenceStatus": "verified",
+      "sourceIds": [
+        "review-20261229-bmc",
+        "review-20261229-bmc-announcement"
+      ],
+      "checkedAt": "2026-12-29",
+      "scope": "Business Model Canvas public course access, reviewed December 2026",
+      "assertion": "Students and staff at this INGENIUM partner may request or register for BMC access; home-specific account instructions apply.",
+      "validUntil": "2027-01-29",
+      "owner": "Entrepreneurial INGENIUM / course organiser"
     },
     {
       "id": "rel-initiative-bmc-university-hka",
       "source": "initiative-bmc",
       "target": "university-hka",
-      "type": "connected_to",
-      "label": "Connected to",
-      "explanation": "INGENIUM Business Model Canvas Resource involves or is connected to Karlsruhe University of Applied Sciences.",
-      "dataClassification": "verified"
+      "type": "eligible_home",
+      "label": "Published home-campus access",
+      "explanation": "The official course welcomes students and staff from INGENIUM partner universities. Registration is required; access is not enrolment.",
+      "dataClassification": "verified",
+      "evidenceStatus": "verified",
+      "sourceIds": [
+        "review-20261229-bmc",
+        "review-20261229-bmc-announcement"
+      ],
+      "checkedAt": "2026-12-29",
+      "scope": "Business Model Canvas public course access, reviewed December 2026",
+      "assertion": "Students and staff at this INGENIUM partner may request or register for BMC access; home-specific account instructions apply.",
+      "validUntil": "2027-01-29",
+      "owner": "Entrepreneurial INGENIUM / course organiser"
     },
     {
       "id": "rel-initiative-bmc-university-xamk",
       "source": "initiative-bmc",
       "target": "university-xamk",
-      "type": "connected_to",
-      "label": "Connected to",
-      "explanation": "INGENIUM Business Model Canvas Resource involves or is connected to South-Eastern Finland University of Applied Sciences.",
-      "dataClassification": "verified"
+      "type": "eligible_home",
+      "label": "Published home-campus access",
+      "explanation": "The official course welcomes students and staff from INGENIUM partner universities. Registration is required; access is not enrolment.",
+      "dataClassification": "verified",
+      "evidenceStatus": "verified",
+      "sourceIds": [
+        "review-20261229-bmc",
+        "review-20261229-bmc-announcement"
+      ],
+      "checkedAt": "2026-12-29",
+      "scope": "Business Model Canvas public course access, reviewed December 2026",
+      "assertion": "Students and staff at this INGENIUM partner may request or register for BMC access; home-specific account instructions apply.",
+      "validUntil": "2027-01-29",
+      "owner": "Entrepreneurial INGENIUM / course organiser"
     },
     {
       "id": "rel-initiative-bmc-university-uda",
       "source": "initiative-bmc",
       "target": "university-uda",
-      "type": "connected_to",
-      "label": "Connected to",
-      "explanation": "INGENIUM Business Model Canvas Resource involves or is connected to University G. d’Annunzio of Chieti–Pescara.",
-      "dataClassification": "verified"
+      "type": "eligible_home",
+      "label": "Published home-campus access",
+      "explanation": "The official course welcomes students and staff from INGENIUM partner universities. Registration is required; access is not enrolment.",
+      "dataClassification": "verified",
+      "evidenceStatus": "verified",
+      "sourceIds": [
+        "review-20261229-bmc",
+        "review-20261229-bmc-announcement"
+      ],
+      "checkedAt": "2026-12-29",
+      "scope": "Business Model Canvas public course access, reviewed December 2026",
+      "assertion": "Students and staff at this INGENIUM partner may request or register for BMC access; home-specific account instructions apply.",
+      "validUntil": "2027-01-29",
+      "owner": "Entrepreneurial INGENIUM / course organiser"
     },
     {
       "id": "rel-initiative-bmc-university-hs",
       "source": "initiative-bmc",
       "target": "university-hs",
-      "type": "connected_to",
-      "label": "Connected to",
-      "explanation": "INGENIUM Business Model Canvas Resource involves or is connected to University of Skövde.",
-      "dataClassification": "verified"
+      "type": "eligible_home",
+      "label": "Published home-campus access",
+      "explanation": "The official course welcomes students and staff from INGENIUM partner universities. Registration is required; access is not enrolment.",
+      "dataClassification": "verified",
+      "evidenceStatus": "verified",
+      "sourceIds": [
+        "review-20261229-bmc",
+        "review-20261229-bmc-announcement"
+      ],
+      "checkedAt": "2026-12-29",
+      "scope": "Business Model Canvas public course access, reviewed December 2026",
+      "assertion": "Students and staff at this INGENIUM partner may request or register for BMC access; home-specific account instructions apply.",
+      "validUntil": "2027-01-29",
+      "owner": "Entrepreneurial INGENIUM / course organiser"
     },
     {
       "id": "rel-initiative-bmc-university-mtu",
@@ -11708,25 +11789,55 @@
       "type": "hosted_by",
       "label": "Hosted by",
       "explanation": "INGENIUM Business Model Canvas Resource is hosted or coordinated by Munster Technological University.",
-      "dataClassification": "verified"
+      "dataClassification": "verified",
+      "evidenceStatus": "verified",
+      "sourceIds": [
+        "review-20261229-bmc",
+        "review-20261229-bmc-announcement"
+      ],
+      "checkedAt": "2026-12-29",
+      "scope": "Business Model Canvas public course access, reviewed December 2026",
+      "assertion": "MTU leads this entrepreneurship learning resource.",
+      "validUntil": "2027-01-29",
+      "owner": "Entrepreneurial INGENIUM / course organiser"
     },
     {
       "id": "rel-initiative-bmc-university-urn",
       "source": "initiative-bmc",
       "target": "university-urn",
-      "type": "connected_to",
-      "label": "Connected to",
-      "explanation": "INGENIUM Business Model Canvas Resource involves or is connected to University of Rouen Normandy.",
-      "dataClassification": "verified"
+      "type": "eligible_home",
+      "label": "Published home-campus access",
+      "explanation": "The official course welcomes students and staff from INGENIUM partner universities. Registration is required; access is not enrolment.",
+      "dataClassification": "verified",
+      "evidenceStatus": "verified",
+      "sourceIds": [
+        "review-20261229-bmc",
+        "review-20261229-bmc-announcement"
+      ],
+      "checkedAt": "2026-12-29",
+      "scope": "Business Model Canvas public course access, reviewed December 2026",
+      "assertion": "Students and staff at this INGENIUM partner may request or register for BMC access; home-specific account instructions apply.",
+      "validUntil": "2027-01-29",
+      "owner": "Entrepreneurial INGENIUM / course organiser"
     },
     {
       "id": "rel-initiative-bmc-university-tuiasi",
       "source": "initiative-bmc",
       "target": "university-tuiasi",
-      "type": "connected_to",
-      "label": "Connected to",
-      "explanation": "INGENIUM Business Model Canvas Resource involves or is connected to Gheorghe Asachi Technical University of Iași.",
-      "dataClassification": "verified"
+      "type": "eligible_home",
+      "label": "Published home-campus access",
+      "explanation": "The official course welcomes students and staff from INGENIUM partner universities. Registration is required; access is not enrolment.",
+      "dataClassification": "verified",
+      "evidenceStatus": "verified",
+      "sourceIds": [
+        "review-20261229-bmc",
+        "review-20261229-bmc-announcement"
+      ],
+      "checkedAt": "2026-12-29",
+      "scope": "Business Model Canvas public course access, reviewed December 2026",
+      "assertion": "Students and staff at this INGENIUM partner may request or register for BMC access; home-specific account instructions apply.",
+      "validUntil": "2027-01-29",
+      "owner": "Entrepreneurial INGENIUM / course organiser"
     },
     {
       "id": "rel-initiative-innovation-challenge-university-mtu",
@@ -12707,7 +12818,17 @@
       "type": "delivered_through",
       "label": "Delivered through",
       "explanation": "The Business Model Canvas resource was designed for delivery through the alliance learning platform.",
-      "dataClassification": "verified"
+      "dataClassification": "verified",
+      "evidenceStatus": "verified",
+      "sourceIds": [
+        "review-20261229-bmc",
+        "review-20261229-bmc-announcement"
+      ],
+      "checkedAt": "2026-12-29",
+      "scope": "Business Model Canvas public course access, reviewed December 2026",
+      "assertion": "The BMC course is delivered on the INGENIUM Education Platform.",
+      "validUntil": "2027-01-29",
+      "owner": "Entrepreneurial INGENIUM / course organiser"
     },
     {
       "id": "rel-bmc-challenge",
@@ -22074,9 +22195,15 @@
       "label": "Hosted by",
       "explanation": "Theory and Practice of the European Union is hosted by University of Rouen Normandy.",
       "sourceIds": [
-        "review-20261224-theory-and-practice-of-the-european-union"
+        "review-20261229-rouen-eu"
       ],
-      "dataClassification": "verified"
+      "dataClassification": "verified",
+      "evidenceStatus": "verified",
+      "checkedAt": "2026-12-29",
+      "scope": "Rouen EU BIP 2027 edition",
+      "assertion": "University of Rouen Normandy hosts the 2027 physical programme.",
+      "validUntil": "2027-01-29",
+      "owner": "Rouen BIP organiser"
     },
     {
       "id": "rel-bip-focus-2027-university-xamk",
@@ -22113,6 +22240,79 @@
         "review-20261224-bip-marine-electrical-systems-through-engine-room-simulation"
       ],
       "dataClassification": "verified"
+    },
+    {
+      "id": "rel-rouen-eu-2027-sending-uniovi",
+      "source": "bip-rouen-eu-theory-2027",
+      "target": "university-uniovi",
+      "type": "sending_partner",
+      "label": "Sending partner",
+      "explanation": "The host explicitly names this sending partner for the 2027 edition. Home nomination, selection and local deadline still require confirmation.",
+      "assertion": "Published sending partner for the Rouen EU BIP 2027 edition.",
+      "scope": "Rouen EU BIP 2027 edition",
+      "sourceIds": [
+        "review-20261229-rouen-eu"
+      ],
+      "evidenceStatus": "verified",
+      "dataClassification": "verified",
+      "checkedAt": "2026-12-29",
+      "validUntil": "2027-01-29",
+      "owner": "Rouen BIP organiser; home mobility office for nomination"
+    },
+    {
+      "id": "rel-rouen-eu-2027-sending-uoc",
+      "source": "bip-rouen-eu-theory-2027",
+      "target": "university-uoc",
+      "type": "sending_partner",
+      "label": "Sending partner",
+      "explanation": "The host explicitly names this sending partner for the 2027 edition. Home nomination, selection and local deadline still require confirmation.",
+      "assertion": "Published sending partner for the Rouen EU BIP 2027 edition.",
+      "scope": "Rouen EU BIP 2027 edition",
+      "sourceIds": [
+        "review-20261229-rouen-eu"
+      ],
+      "evidenceStatus": "verified",
+      "dataClassification": "verified",
+      "checkedAt": "2026-12-29",
+      "validUntil": "2027-01-29",
+      "owner": "Rouen BIP organiser; home mobility office for nomination"
+    },
+    {
+      "id": "rel-rouen-eu-2027-sending-uda",
+      "source": "bip-rouen-eu-theory-2027",
+      "target": "university-uda",
+      "type": "sending_partner",
+      "label": "Sending partner",
+      "explanation": "The host explicitly names this sending partner for the 2027 edition. Home nomination, selection and local deadline still require confirmation.",
+      "assertion": "Published sending partner for the Rouen EU BIP 2027 edition.",
+      "scope": "Rouen EU BIP 2027 edition",
+      "sourceIds": [
+        "review-20261229-rouen-eu"
+      ],
+      "evidenceStatus": "verified",
+      "dataClassification": "verified",
+      "checkedAt": "2026-12-29",
+      "validUntil": "2027-01-29",
+      "owner": "Rouen BIP organiser; home mobility office for nomination"
+    },
+    {
+      "id": "rel-bmc-eligible-mtu",
+      "source": "initiative-bmc",
+      "target": "university-mtu",
+      "type": "eligible_home",
+      "label": "Published home-campus access",
+      "explanation": "The official course welcomes students and staff from INGENIUM partner universities. Registration is required; access is not enrolment.",
+      "dataClassification": "verified",
+      "evidenceStatus": "verified",
+      "sourceIds": [
+        "review-20261229-bmc",
+        "review-20261229-bmc-announcement"
+      ],
+      "checkedAt": "2026-12-29",
+      "scope": "Business Model Canvas public course access, reviewed December 2026",
+      "assertion": "Students and staff at this INGENIUM partner may request or register for BMC access; home-specific account instructions apply.",
+      "validUntil": "2027-01-29",
+      "owner": "Entrepreneurial INGENIUM / course organiser"
     }
   ],
   "sources": [
@@ -24516,6 +24716,53 @@
       "kind": "Official INGENIUM webpage",
       "url": "https://ingenium-university.eu/event/school-community-development-and-youth-work-approaches/",
       "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "review-20261224-mtu-bip-guidance",
+      "title": "MTU general BIP information and contact form",
+      "kind": "Public university guidance",
+      "url": "https://www.mymtu.ie/news/2026/ingenium-bip/",
+      "verifiedAt": "2026-12-24",
+      "notes": "Provides general MTU information. Individual Rouen eligibility and nomination dates need local confirmation."
+    },
+    {
+      "id": "review-20261224-student-calendar-offices",
+      "title": "Alliance student calendar and local offices",
+      "kind": "Official INGENIUM webpage",
+      "url": "https://ingenium-university.eu/students/ingenium-european-campus/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "review-20261229-bmc",
+      "title": "Business Model Canvas course and registration instructions",
+      "url": "https://ingenium-university.eu/courses/business-model-canvas/",
+      "kind": "Official INGENIUM webpage",
+      "publisher": "INGENIUM European University",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "review-20261229-bmc-announcement",
+      "title": "Business Model Canvas HKA and MTU account routes",
+      "url": "https://ingenium-university.eu/the-business-model-canvas-course-is-now-live-learn-how-to-design-smarter-business-models-with-ingenium/",
+      "kind": "Official INGENIUM webpage",
+      "publisher": "INGENIUM European University",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "review-20261229-rouen-eu",
+      "title": "Rouen EU BIP 2027 host and sending partners",
+      "url": "https://ingenium-university.eu/event/theory-and-practice-of-the-european-union/",
+      "kind": "Official INGENIUM webpage",
+      "publisher": "INGENIUM European University",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "review-20261229-bmc-hka-form",
+      "title": "HKA BMC registration form notice: use Single Sign-On",
+      "kind": "Official registration boundary notice; inspected in browser",
+      "url": "https://forms.office.com/Pages/ResponsePage.aspx?id=7SYao4ji6EmKlM8jisImYlou6Q7x0zxPkIawcVRzVmhURUVOU1ZEUlpKTVZIODlNUFhTVU83QVFFWi4u",
+      "publisher": "Course registration service linked by INGENIUM",
+      "verifiedAt": "2026-12-29"
     }
   ],
   "calendarEvents": [

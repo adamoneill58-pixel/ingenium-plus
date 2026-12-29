@@ -42,6 +42,7 @@ export default function CampusMap({
   onSelect,
   onCampus,
   publicEntry = false,
+  home,
 }: {
   universities: Entity[];
   records: Entity[];
@@ -49,6 +50,7 @@ export default function CampusMap({
   onSelect: (id: string) => void;
   onCampus: (id: string) => void;
   publicEntry?: boolean;
+  home?: string;
 }) {
   const {state,personal,persona}=useSimulation();
   const viewportRef = useRef<HTMLDivElement>(null);
@@ -346,8 +348,8 @@ export default function CampusMap({
               <div><dt>{selectedRecord.type==="person"?"Profile":"Evidence checked"}</dt><dd>{selectedRecord.lastChecked?.slice(0, 10) ?? selectedRecord.lastVerified}</dd></div>
             </dl>
             <p className="map-location-note">{selectedRecord.type==="person"?"This fictional profile is grouped with its simulated university. The marker does not represent a person's location.":"The opportunity marker shows a published campus association. It is not a claimed venue."}</p>
-            <Link className="button button--primary" href={selectedRecord.dataClassification==="sample"?simulationHref(selectedRecord):`/records/${selectedRecord.slug}`}>{selectedRecord.type==="person"?"Open demo profile":"Evidence & official next step"} <ArrowUpRight size={16} /></Link>
-            {simSpaces.filter((space)=>space.mode===state.mode&&spaceEntityId(space)===selectedRecord.id).map((space)=><Link key={space.id} className="button button--secondary" href={`/campus/${space.id}?mode=${state.mode}`}>Open my demo workspace →</Link>)}
+            <Link className="button button--primary" href={selectedRecord.dataClassification==="sample"?simulationHref(selectedRecord):`/records/${selectedRecord.slug}${home?`?home=${encodeURIComponent(home)}`:""}`}>{selectedRecord.type==="person"?"Open demo profile":"Evidence & official next step"} <ArrowUpRight size={16} /></Link>
+            {!publicEntry && simSpaces.filter((space)=>space.mode===state.mode&&spaceEntityId(space)===selectedRecord.id).map((space)=><Link key={space.id} className="button button--secondary" href={`/campus/${space.id}?mode=${state.mode}`}>Open my demo workspace →</Link>)}
             <button className="map-back" onClick={() => onSelect("")}>Back to campuses</button>
           </>
         ) : matchingClusterRecords.length ? (

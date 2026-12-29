@@ -1,3 +1,4 @@
+import { stagePilotImport } from "../scripts/stage-pilot-import.mjs";
 import { retentionPlan } from "../scripts/retention.mjs";
 import assert from "node:assert/strict";
 import test, { after } from "node:test";
@@ -919,4 +920,78 @@ test("data health exposes missing coverage and distinguishes conflicts from fail
   assert.equal(h.failed, 1);
   assert.equal(h.coverage[0].records, 0);
   assert.equal(h.records.length, 2);
+});
+
+test("pilot routes distinguish MTU registration, partner sign-in and local BIP eligibility", async () => {
+  const pilot = await server.ssrLoadModule("/lib/v2/student-pilot.ts");
+  const byId = new Map(catalogue.records.map((record) => [record.id, record]));
+  const canvas = byId.get(pilot.businessModelId);
+  assert.match(pilot.studentRoute(canvas, "university-mtu").href, /^https:\/\/forms\.office\.com\//);
+  assert.equal(pilot.studentRoute(canvas, "university-urn").href, pilot.canvasSignIn);
+  assert.equal(pilot.studentRoute(canvas, "not-a-campus").href, pilot.canvasCourse);
+  const bip = pilot.studentRoute(byId.get(pilot.euBipId), "university-mtu");
+  assert.match(bip.explanation, /outside the sending partners/);
+  assert.match(bip.href, /^https:\/\/www\.mymtu\.ie\//);
+  assert.equal(bip.contact, "ingenium@mtu.ie");
+  assert.equal(new Set(pilot.pilotListings.map((row) => row.id)).size, 20);
+  assert.ok(pilot.pilotListings.every((row) => byId.has(row.id)));
+});
+
+test("credit uncertainty and deadline disputes leave separate confirmed dates usable", () => {
+  const entries = domain.allCalendarEntries(catalogue.records, catalogue.calendarEvents);
+  const ipc = entries.find((entry) => entry.id === "bip-international-project-challenge-activity");
+  assert.equal(ipc.conflict, false);
+  assert.match(ical.makeCalendar(ipc), /DTSTART;VALUE=DATE:20270412/);
+  const rouen = entries.find((entry) => entry.id === "bip-rouen-eu-theory-2027-online_component");
+  assert.throws(() => ical.makeCalendar(rouen), /approximate/);
+  const [unrelatedDate] = domain.allCalendarEntries(
+    [{ ...catalogue.records.find((row) => row.id === "opportunity-student-partnerships-2627-round1"),
+      startDate: "2027-01-10", activityDatePrecision: "day" }],
+  );
+  assert.equal(unrelatedDate.conflict, false);
+  assert.match(ical.makeCalendar(unrelatedDate), /20270110/);
+});
+
+test("staged public import replays cleanly and holds overrides, mismatches and invalid dates", async () => {
+  const fixture = JSON.parse(await readFile(new URL("../docs/pilot/public-import-sample.json", import.meta.url), "utf8"));
+  const first = stagePilotImport(catalogue, fixture);
+  assert.deepEqual(first.report.map(({ outcome }) => outcome), ["edit", "held"]);
+  const replay = stagePilotImport(first.candidate, fixture);
+  assert.deepEqual(replay.report.map(({ outcome }) => outcome), ["unchanged", "held"]);
+  assert.deepEqual(replay.candidate, first.candidate);
+  const mismatch = structuredClone(fixture);
+  mismatch.rows[0].changes.workload.from = "different last reviewed value";
+  assert.equal(stagePilotImport(catalogue, mismatch).report[0].outcome, "conflict");
+  const invalid = structuredClone(fixture);
+  invalid.rows[0].changes.startDate = { from: "2027-04-19", to: "2027-02-31" };
+  assert.equal(stagePilotImport(catalogue, invalid).report[0].outcome, "invalid");
+  assert.ok(!catalogue.records.some((r) => r.workload === fixture.rows[0].changes.workload.to));
+});
+
+test("staged source additions, graph links and separate calendar IDs replay without duplication", async () => {
+  const base = structuredClone(catalogue);
+  const recordId = "pilot-test-public-record";
+  const original = base.records.find((r) => r.id === "bip-rouen-eu-theory-2027");
+  const source = { id: "pilot-test-official-source", title: "Test fixture source",
+    url: "https://ingenium-university.eu/event/theory-and-practice-of-the-european-union/" };
+  const shared = { owner: "Fixture coordinator", source, checkedAt: "2026-12-24", reason: "Synthetic test case" };
+  const input = {
+    version: 1, origin: "public-fixture", rows: [
+      { ...shared, externalId: "fixture-new-record", kind: "record", id: recordId,
+        create: { ...original, id: recordId, slug: recordId, sourceId: source.id } },
+      { ...shared, externalId: "fixture-new-date", kind: "calendar", id: `${recordId}-online`,
+        create: { id: `${recordId}-online`, recordId, kind: "online_component", title: "Test session",
+          start: "2027-03-16T13:00:00+01:00", precision: "instant",
+          timezone: "Europe/Paris", sourceUrl: source.url } },
+    ],
+  };
+  const first = stagePilotImport(base, input);
+  assert.deepEqual(first.report.map(({ outcome }) => outcome), ["add", "add"]);
+  assert.equal(first.candidate.relationships.length, base.relationships.length + 1);
+  assert.equal(first.candidate.sources.length, base.sources.length + 1);
+  const replay = stagePilotImport(first.candidate, input);
+  assert.deepEqual(replay.report.map(({ outcome }) => outcome), ["unchanged", "unchanged"]);
+  assert.deepEqual(replay.candidate, first.candidate);
+  const omitted = stagePilotImport(first.candidate, { ...input, rows: [] });
+  assert.deepEqual(omitted.candidate, first.candidate);
 });

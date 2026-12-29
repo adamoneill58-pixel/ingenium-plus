@@ -17,12 +17,16 @@ import { EntityCard } from "@/components/EntityCard";
 import { AvailabilityBadge } from "@/components/v2/AvailabilityBadge";
 import { Useful } from "@/components/v2/PilotContext";
 import { RecordActions } from "@/components/RecordActions";
+import { StudentNextStep } from "@/components/v2/StudentNextStep";
+import { FundingWorksheet } from "@/components/v2/FundingWorksheet";
+import { allCalendarEntries, availability } from "@/lib/v2/domain";
+import { comparisonId, pilotById } from "@/lib/v2/student-pilot";
 
 import { typeLabels } from "@/lib/labels";
 import type { SampleChat } from "@/lib/v15-data";
 import type { StudentProfile } from "@/lib/record-logic";
 const sampleStudents: StudentProfile[] = [];
-import { getNeighbours, getRelationshipsForEntity } from "@/lib/record-logic";
+import { buildGraphPayload, indexGraph, neighbours as graphNeighbours } from "@/lib/v2/graph";
 import { getRuntimeDataset } from "@/lib/v151/runtime-data";
 
 export async function generateMetadata({
@@ -40,8 +44,10 @@ export async function generateMetadata({
 
 export default async function RecordPage({
   params,
+  searchParams,
 }: {
   params: Promise<{ slug: string }>;
+  searchParams?: Promise<Record<string, string | string[] | undefined>>;
 }) {
   const { slug } = await params;
   const dataset = await getRuntimeDataset();
@@ -53,17 +59,24 @@ export default async function RecordPage({
   );
   const entity = dataset.records.find((record) => record.slug === slug);
   if (!entity) notFound();
+  const review = pilotById.get(entity.id);
+  const studentDecision = Boolean(review || entity.id === comparisonId);
+  const closed = availability(entity).value === "closed";
+  const dates = studentDecision
+    ? allCalendarEntries([entity], (dataset.calendarEvents ?? []).filter((entry) => entry.recordId === entity.id))
+    : [];
+  const universities = dataset.records
+    .filter((record) => record.type === "university")
+    .map((record) => ({ id: record.id, label: record.shortTitle ?? record.title }))
+    .sort((a, b) => a.label.localeCompare(b.label));
 
-  const relationships = getRelationshipsForEntity(
-    entity.id,
-    dataset.relationships,
-  );
-  const neighbours = getNeighbours(
-    entity.id,
-    dataset.records,
-    dataset.relationships,
-  )
-    .filter((item) => item.type !== "university")
+  const search = await searchParams;
+  const home = typeof search?.home === "string" && universities.some((u)=>u.id===search.home) ? search.home : "";
+  const graph = indexGraph(buildGraphPayload(dataset.records,dataset.relationships,dataset.sources,dataset.storage));
+  const connections = graphNeighbours(graph,entity.id);
+  const relationships = connections.map((c)=>({...c.edge,label:c.label}));
+  const neighbours = connections.map((c)=>recordById.get(c.id))
+    .filter((item): item is NonNullable<typeof item> => Boolean(item && item.type !== "university"))
     .slice(0, 6);
   const sources = [...new Set([entity.sourceId, ...(entity.sourceIds ?? [])])]
     .map((id) => evidenceById.get(id))
@@ -92,7 +105,8 @@ export default async function RecordPage({
         <p>{entity.studentSummary}</p>
         <RecordActions entity={entity} />
         <Useful id={entity.id} />
-        {entity.officialUrl && (
+        {studentDecision && <a className="button button--primary" href="#opportunity-next-step">Check your next step</a>}
+        {entity.officialUrl && !studentDecision && (
           <a
             className="button button--primary"
             href={entity.officialUrl}
@@ -107,6 +121,28 @@ export default async function RecordPage({
 
       <div className="record-layout">
         <article className="record-content">
+          {studentDecision && (
+            <><StudentNextStep key={entity.id} record={{ id: entity.id, type: entity.type, officialUrl: entity.officialUrl }} universities={universities} closed={closed} />
+            {entity.type === "bip" && <FundingWorksheet />}</>
+          )}
+          {dates.length > 0 && (
+            <section aria-labelledby="important-dates-heading">
+              <h2 id="important-dates-heading">Important dates</h2>
+              <ul>
+                {dates.map((entry) => (
+                  <li key={entry.id}>
+                    <strong>{entry.kind === "activity" ? (entity.type === "bip" ? "Physical component" : "Activity") : entry.kind.replaceAll("_", " ")}. </strong>
+                    {entry.dateLabel ?? [entry.start, entry.end].filter(Boolean).join(" to ")}
+                    {entry.conflict && " · disputed"}
+                    {!entry.conflict && entry.precision !== "approximate" && (
+                      <> · <a href={`/api/v2/calendar?id=${encodeURIComponent(entry.id)}`}>Export date</a></>
+                    )}
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+
           {entity.fullDescription && (
             <section>
               <span className="eyebrow">Overview</span>
@@ -159,13 +195,24 @@ export default async function RecordPage({
                   <dd>{entity.applicationDeadline}</dd>
                 </>
               )}
-              {entity.ects && (
+              {entity.conflictingFields?.includes("credits") ? (
+                <><dt>Credit</dt><dd>Official sources disagree. Confirm the value with the programme coordinator.</dd></>
+              ) : entity.ects ? (
                 <>
                   <dt>
                     <BookOpen aria-hidden="true" />
                     Credit
                   </dt>
                   <dd>{entity.ects} ECTS</dd>
+                </>
+              ) : entity.ects === 0 && studentDecision ? (
+                <><dt>Credit</dt><dd>0 ECTS. Check the course description for any badge or completion record.</dd></>
+              ) : null}
+              {studentDecision && (
+                <>
+                  <dt>Workload</dt><dd>{entity.workload ?? "Check expected time and attendance with the organiser."}</dd>
+                  <dt>Cost and support</dt><dd>{entity.funding ?? "Check costs and support with the organiser or your home office."}</dd>
+                  {entity.type === "bip" && <><dt>Recognition</dt><dd>Ask your home university about recognition and the learning agreement.</dd></>}
                 </>
               )}
               {entity.academicLevel && (
@@ -225,6 +272,7 @@ export default async function RecordPage({
                 `This record makes ${entity.title} visible within the wider INGENIUM network, including its hosts, routes and related opportunities.`}
             </p>
           </section>
+          <p><Link className="button button--secondary" href={`/explore?view=network&node=${entity.id}${home?`&home=${home}`:""}`}>Explore this record’s documented connections</Link></p>
           {relationships.length > 0 && (
             <section>
               <span className="eyebrow">Network evidence</span>
@@ -248,6 +296,7 @@ export default async function RecordPage({
                         <span>{relationship.label}</span>
                         <strong>{other.title}</strong>
                         <small>{relationship.explanation}</small>
+                        <small>{relationship.evidenceStatus} · {relationship.scope} · {relationship.checkedAt??"Calculated from catalogue topics"}</small>
                         <ArrowRight aria-hidden="true" />
                       </Link>
                     )
@@ -334,6 +383,7 @@ export default async function RecordPage({
           <ShieldCheck aria-hidden="true" />
           <span className="eyebrow">Evidence and freshness</span>
           <h2>Check the source</h2>
+          {review && <p>Responsible office or role: {review.owner}.</p>}
           <p>
             <strong>{entity.confidence} confidence</strong> · human verification{" "}
             {entity.lastVerified}

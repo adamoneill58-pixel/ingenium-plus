@@ -40,6 +40,12 @@ For a fresh clone or another computer, run `npm run vercel:link` once. This sele
 
 The public interface, social/learning simulations and eight video assets are shared unchanged. Existing Cloudflare database and storage resources are not copied or written during the Vercel deployment. Activating real account, team, upload or collection services requires a separate backend configuration.
 
-## Source control
+## Source control and v2.1 review
 
-Work on the `vercel-migration` branch in this normal local Git checkout. The `sites-reference` remote points at the original local source and has pushing disabled. This deployment is not connected to automatic GitHub builds: publish from this folder with the checked deployment commands. Changes made in the older Sites checkout do not automatically update this Vercel project.
+Verified 29 December 2026: Vercel project `ingeniumplus`, team `a0-n` / `A0N`, is connected to `adamoneill58-pixel/ingenium-plus`. Non-production branch pushes create automatic previews. The production environment tracks **main** and automatically assigns the existing production domains. A merge to main therefore triggers a production deployment; it requires Adam's explicit approval. Do not run `npm run deploy` as part of feature verification.
+
+Current implementation branch: `feature/v2-1-functional-campus-graph`, based on the preserved December pilot commit `e2ee1f5`. Use `npm run lint`, `npm test` and `npm run check:links` before pushing this branch. Confirm the preview is READY, its Git SHA matches the tested commit, and the actual rendered preview works. Keep existing Vercel authentication protection. No alias, production-branch, domain, environment-secret or protection changes are needed for review.
+
+`config/vercel-project.json` remains the intended project identity. A fresh checkout has no `.vercel` link; the Git preview workflow does not require downloading environment secrets or creating a local link. The manual deployment script still validates the link before a separately authorised CLI preview or production release. The older `working/ingenium-vercel-2026-10-18` checkout remains separate and must not be reset or overwritten. Do not push this checkout through Sites or to `sites-reference`.
+
+Resume implementation from [the active v2.1 checkpoint](docs/v2-1/CHECKPOINT.md) and [acceptance ledger](docs/v2-1/ACCEPTANCE.md). The retained October and December documents contain historical verification; their test counts are not current release evidence.
